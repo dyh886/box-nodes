@@ -1,10 +1,4 @@
 proxies:
-- name: HK-Hong Kong-9282423-rhih
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸 US 1055 | 参考2.0M | http
   type: http
   server: 129.153.93.183
@@ -14,17 +8,32 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 129.153.93.183
-- name: US-Irvine-24714113-rifl
-  type: http
-  server: 38.247.141.135
-  port: 443
-  tls: true
-  sni: 38.247.141.135
-  skip-cert-verify: true
 - name: 🇺🇸 US 1060 | 参考4.7M | http
   server: 23.133.176.14
   port: 443
   type: http
   password: None
   tls: true
+  skip-cert-verify: true
+- name: DE-Nuremberg-9699412-lotr
+  type: http
+  server: 159.69.94.125
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: DE-Nuremberg-310916311-loyo
+  type: http
+  server: 213.109.163.119
+  port: 443
+  tls: true
+  sni: 213.109.163.119
+  skip-cert-verify: true
+- name: DE-Berlin-79213223-lokc
+  type: http
+  server: 217.92.132.233
+  port: 443
+  tls: true
+  sni: 217.92.132.233
   skip-cert-verify: true
