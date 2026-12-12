@@ -43,24 +43,6 @@ proxies:
   udp: false
 - name: "独家·日本·家宽"
   type: http
-  server: "by-us-fmt-5-edge-1.bringyour.com"
-  port: 7173
-  username: "06H3L0HERRRD96L69OUKPI09HO3S22FNHOQIUK5KV5HM68GR04A3OT5HE4"
-  password: "x"
-  tls: true
-  skip-cert-verify: false
-  udp: false
-- name: "独家·日本·家宽 ·2"
-  type: http
-  server: "by-us-fmt-5-edge-7.bringyour.com"
-  port: 7131
-  username: "06H3L0HP0S7IFBGG7JJFOJ41TM316PVEHA6T7PPNM4SOPH8FJODMEMQ1C8"
-  password: "x"
-  tls: true
-  skip-cert-verify: false
-  udp: false
-- name: "独家·日本·家宽 ·3"
-  type: http
   server: "by-us-fmt-5-edge-7.bringyour.com"
   port: 7167
   username: "06H3L09IJRT4MU5JQHR1C1A53Q9GRN62I88HDQPLPJH9E33HV6HQNP6IP0"
@@ -68,25 +50,7 @@ proxies:
   tls: true
   skip-cert-verify: false
   udp: false
-- name: "独家·日本·家宽 ·4"
-  type: http
-  server: "by-us-fmt-5-edge-4.bringyour.com"
-  port: 7167
-  username: "06H3L0H398RVL4MALBLLV2IC4VK6SUL765AFPOKM0LACK2V6SBR8J6T37S"
-  password: "x"
-  tls: true
-  skip-cert-verify: false
-  udp: false
-- name: "独家·日本·家宽 ·5"
-  type: http
-  server: "by-us-fmt-5-edge-0.bringyour.com"
-  port: 7149
-  username: "06H3L0IIP3MVTLA4R306DIFKD0GORJRN3CIS3AJ37KPBJJQK475URQEQUS"
-  password: "x"
-  tls: true
-  skip-cert-verify: false
-  udp: false
-- name: "独家·日本·家宽 ·6"
+- name: "独家·日本·家宽 ·2"
   type: http
   server: "by-us-fmt-5-edge-1.bringyour.com"
   port: 7161
@@ -95,16 +59,7 @@ proxies:
   tls: true
   skip-cert-verify: false
   udp: false
-- name: "独家·日本·家宽 ·7"
-  type: http
-  server: "by-us-fmt-5-edge-7.bringyour.com"
-  port: 7131
-  username: "06H3L131FKPBVUB70TS76U82UTPNRUF9FVUDP1KQ970RD2J6J8PABLM2CS"
-  password: "x"
-  tls: true
-  skip-cert-verify: false
-  udp: false
-- name: "独家·日本·家宽 ·8"
+- name: "独家·日本·家宽 ·3"
   type: http
   server: "by-us-fmt-5-edge-7.bringyour.com"
   port: 7119
@@ -122,7 +77,7 @@ proxies:
   tls: true
   skip-cert-verify: false
   udp: false
-- name: "独家·日本·家宽 ·9"
+- name: "独家·日本·家宽 ·4"
   type: http
   server: "by-us-fmt-5-edge-0.bringyour.com"
   port: 7119
@@ -131,11 +86,56 @@ proxies:
   tls: true
   skip-cert-verify: false
   udp: false
-- name: "独家·日本·家宽 ·10"
+- name: "独家·日本·家宽 ·5"
   type: http
   server: "by-us-fmt-5-edge-4.bringyour.com"
   port: 7125
   username: "06H3L131FEGNS54I08ELC6FHJ6N1AKT7T74BF89FOAU3QT8TQ82IBVUGN0"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·6"
+  type: http
+  server: "by-us-fmt-5-edge-4.bringyour.com"
+  port: 7131
+  username: "06H3L1D0DJLCJ6T0O3256SG804RBSOEP094SBA065LP80QAO4Q3TUBKR4O"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·7"
+  type: http
+  server: "by-us-fmt-5-edge-1.bringyour.com"
+  port: 7155
+  username: "06H3L1DVQ7DLUGK6NLFN2LTENKNIBP7M793LBSDO8SOHI21BFPF6QJ9VUG"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·8"
+  type: http
+  server: "by-us-fmt-5-edge-1.bringyour.com"
+  port: 7131
+  username: "06H3L1DG220GFTJVASDD66E3FVPC6RA0S0T1DBFV4FCQTDETCTJF8DAP1O"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·9"
+  type: http
+  server: "by-us-fmt-5-edge-1.bringyour.com"
+  port: 7143
+  username: "06H3L1E9UGCF5URQHLSIMIQ46JRENV868SDNMDDBVSKNMJI6RLCJC3TOL8"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·10"
+  type: http
+  server: "by-us-fmt-5-edge-7.bringyour.com"
+  port: 7155
+  username: "06H3L147NMPCII964G4D25M4CK3RS69SBILOMBQLT7V6KEDVPFLE56R930"
   password: "x"
   tls: true
   skip-cert-verify: false
@@ -151,18 +151,18 @@ proxies:
   udp: false
 - name: "独家·日本·家宽 ·11"
   type: http
-  server: "by-us-fmt-5-edge-7.bringyour.com"
-  port: 7155
-  username: "06H3L147NMPCII964G4D25M4CK3RS69SBILOMBQLT7V6KEDVPFLE56R930"
+  server: "by-us-fmt-5-edge-0.bringyour.com"
+  port: 7149
+  username: "06H3L0IIP3MVTLA4R306DIFKD0GORJRN3CIS3AJ37KPBJJQK475URQEQUS"
   password: "x"
   tls: true
   skip-cert-verify: false
   udp: false
 - name: "独家·日本·家宽 ·12"
   type: http
-  server: "by-us-fmt-5-edge-4.bringyour.com"
+  server: "by-us-fmt-5-edge-0.bringyour.com"
   port: 7131
-  username: "06H3L1D0DJLCJ6T0O3256SG804RBSOEP094SBA065LP80QAO4Q3TUBKR4O"
+  username: "06H3L1QLS9D8KJOJVI7IAQCSMO0ICJP0TODVJDE84TKLTH8HP6AQ04R7A8"
   password: "x"
   tls: true
   skip-cert-verify: false
@@ -170,8 +170,8 @@ proxies:
 - name: "独家·日本·家宽 ·13"
   type: http
   server: "by-us-fmt-5-edge-1.bringyour.com"
-  port: 7155
-  username: "06H3L1DVQ7DLUGK6NLFN2LTENKNIBP7M793LBSDO8SOHI21BFPF6QJ9VUG"
+  port: 7161
+  username: "06H3L1JL9J4FAFFFOTD6ENUOTMAS5RDFI5MG3O1NPDN69KUN0R8HEVQ9L0"
   password: "x"
   tls: true
   skip-cert-verify: false
@@ -179,17 +179,53 @@ proxies:
 - name: "独家·日本·家宽 ·14"
   type: http
   server: "by-us-fmt-5-edge-1.bringyour.com"
-  port: 7131
-  username: "06H3L1DG220GFTJVASDD66E3FVPC6RA0S0T1DBFV4FCQTDETCTJF8DAP1O"
+  port: 7173
+  username: "06H3L1VM4QCTH8MDPKJP8H7S36D0N4EG11VTQDBMF2PPDFNDM042V4SD2O"
   password: "x"
   tls: true
   skip-cert-verify: false
   udp: false
 - name: "独家·日本·家宽 ·15"
   type: http
+  server: "by-us-fmt-5-edge-0.bringyour.com"
+  port: 7161
+  username: "06H3L1EHGCES2EKFAFCO60GFQGB61LGJ55BQ0OL7F01U1TJ5KV8BOHNE4C"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·16"
+  type: http
+  server: "by-us-fmt-5-edge-7.bringyour.com"
+  port: 7131
+  username: "06H3L131FKPBVUB70TS76U82UTPNRUF9FVUDP1KQ970RD2J6J8PABLM2CS"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·17"
+  type: http
   server: "by-us-fmt-5-edge-1.bringyour.com"
-  port: 7143
-  username: "06H3L1E9UGCF5URQHLSIMIQ46JRENV868SDNMDDBVSKNMJI6RLCJC3TOL8"
+  port: 7125
+  username: "06H3L26R3KPHE8SVFSOVQNBQT1BLOLE4P107QMCO6NCEM4S0KL93ABAO58"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·18"
+  type: http
+  server: "by-us-fmt-5-edge-4.bringyour.com"
+  port: 7131
+  username: "06H3L22I9DB3C6EN69Q4N7Q8LNEDG9DNP13SQRDR72K9NCVKQ2BU2C3MVK"
+  password: "x"
+  tls: true
+  skip-cert-verify: false
+  udp: false
+- name: "独家·日本·家宽 ·19"
+  type: http
+  server: "by-us-fmt-5-edge-1.bringyour.com"
+  port: 7173
+  username: "06H3L0HERRRD96L69OUKPI09HO3S22FNHOQIUK5KV5HM68GR04A3OT5HE4"
   password: "x"
   tls: true
   skip-cert-verify: false
@@ -227,41 +263,9 @@ proxies:
   tls: true
   sni: 185.219.159.15
   skip-cert-verify: true
-- name: "分享·wu-8f49uvltta"
+- name: "独家·美国·芝加哥 XHTTP4"
   type: vless
-  server: "c.arlong.top"
-  port: 30003
-  uuid: "d3590c89-4b84-403c-ac19-d988a4f1fd2e"
-  udp: false
-  tls: true
-  servername: "www.mysql.com"
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: "/"
-    mode: auto
-    x-padding-bytes: "100-1000"
-  reality-opts:
-    public-key: "0ePdXIJvF6uy0-ZcJ9gGGE8eJ_ivTzfFHeuT7Jkd-WY"
-    short-id: "de02"
-- name: "独家·美国·芝加哥 XHTTP1"
-  type: vless
-  server: "icook.hk"
-  port: 443
-  uuid: "a0aaa8cc-2245-4d35-bd40-89496774779d"
-  udp: false
-  tls: true
-  servername: "assets.lvregina.top"
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: "/static/c2d9821bac0bfc60"
-    mode: packet-up
-    headers:
-      Host: "assets.lvregina.top"
-- name: "独家·美国·芝加哥 XHTTP2"
-  type: vless
-  server: "www.visa.com.sg"
+  server: "assets.lvregina.top"
   port: 443
   uuid: "a0aaa8cc-2245-4d35-bd40-89496774779d"
   udp: false
@@ -289,9 +293,9 @@ proxies:
     mode: packet-up
     headers:
       Host: "assets.lvregina.top"
-- name: "独家·美国·芝加哥 XHTTP4"
+- name: "独家·美国·芝加哥 XHTTP2"
   type: vless
-  server: "assets.lvregina.top"
+  server: "www.visa.com.sg"
   port: 443
   uuid: "a0aaa8cc-2245-4d35-bd40-89496774779d"
   udp: false
@@ -304,15 +308,21 @@ proxies:
     mode: packet-up
     headers:
       Host: "assets.lvregina.top"
-- name: "独家·美国·芝加哥 Hy2"
-  type: hysteria2
-  server: "sync.lvregina.top"
-  port: 34433
-  ports: "20000-50000"
-  password: "ZdckBHkteo9SFxcbcz7dVPw1"
-  sni: "sync.lvregina.top"
-  skip-cert-verify: false
-  udp: true
+- name: "独家·美国·芝加哥 XHTTP1"
+  type: vless
+  server: "icook.hk"
+  port: 443
+  uuid: "a0aaa8cc-2245-4d35-bd40-89496774779d"
+  udp: false
+  tls: true
+  servername: "assets.lvregina.top"
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: "/static/c2d9821bac0bfc60"
+    mode: packet-up
+    headers:
+      Host: "assets.lvregina.top"
 - name: "独家·日本·Skyline Hy2"
   type: hysteria2
   server: "jp.worki.dpdns.org"
@@ -340,10 +350,10 @@ proxies:
     headers:
       Host: "hk5.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·香港E2"
+- name: "独家·香港E1"
   type: vless
-  server: "43.239.158.167"
-  port: 2087
+  server: "103.30.76.171"
+  port: 8443
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
@@ -368,10 +378,10 @@ proxies:
     headers:
       Host: "hk5.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·香港E1"
+- name: "独家·香港E2"
   type: vless
-  server: "103.30.76.171"
-  port: 8443
+  server: "43.239.158.167"
+  port: 2087
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
@@ -382,187 +392,47 @@ proxies:
     headers:
       Host: "hk5.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·美西1"
-  type: vless
-  server: "43.239.158.167"
-  port: 2087
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "w2.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/57252d2116d6439f"
-    headers:
-      Host: "w2.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·美西4"
-  type: vless
-  server: "140.245.88.20"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "w2.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/57252d2116d6439f"
-    headers:
-      Host: "w2.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·美西3"
+- name: "独家·加拿大3"
   type: vless
   server: "182.237.0.114"
   port: 8443
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "w2.1free.us.ci"
+  servername: "us1.1am.cc.cd"
   network: ws
   ws-opts:
-    path: "/57252d2116d6439f"
+    path: "/492fbb0e1ab5996d"
     headers:
-      Host: "w2.1free.us.ci"
+      Host: "us1.1am.cc.cd"
   client-fingerprint: chrome
-- name: "独家·美西2"
-  type: vless
-  server: "129.225.190.175"
-  port: 2096
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "w2.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/57252d2116d6439f"
-    headers:
-      Host: "w2.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·GPT流媒体专有节点4"
-  type: vless
-  server: "129.225.190.175"
-  port: 2096
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk6.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
-    headers:
-      Host: "hk6.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·GPT流媒体专有节点3"
+- name: "独家·加拿大1"
   type: vless
   server: "140.245.88.20"
   port: 8443
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "hk6.1free.us.ci"
+  servername: "us1.1am.cc.cd"
   network: ws
   ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    path: "/492fbb0e1ab5996d"
     headers:
-      Host: "hk6.1free.us.ci"
+      Host: "us1.1am.cc.cd"
   client-fingerprint: chrome
-- name: "独家·GPT流媒体专有节点1"
-  type: vless
-  server: "103.30.76.171"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk6.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
-    headers:
-      Host: "hk6.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·GPT流媒体专有节点2"
+- name: "独家·加拿大2"
   type: vless
   server: "43.239.158.167"
   port: 2087
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "hk6.1free.us.ci"
+  servername: "us1.1am.cc.cd"
   network: ws
   ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    path: "/492fbb0e1ab5996d"
     headers:
-      Host: "hk6.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·香港D1"
-  type: vless
-  server: "43.239.158.167"
-  port: 2087
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/69258b95124b5273"
-    headers:
-      Host: "hk1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·香港D3"
-  type: vless
-  server: "103.30.76.171"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/69258b95124b5273"
-    headers:
-      Host: "hk1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·香港D2"
-  type: vless
-  server: "187.79.192.182"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/69258b95124b5273"
-    headers:
-      Host: "hk1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·香港D4"
-  type: vless
-  server: "182.237.0.114"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/69258b95124b5273"
-    headers:
-      Host: "hk1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·悉尼2"
-  type: vless
-  server: "103.30.76.171"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "au1.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/9c4e71a2d8b03f51"
-    headers:
-      Host: "au1.1free.us.ci"
+      Host: "us1.1am.cc.cd"
   client-fingerprint: chrome
 - name: "独家·悉尼1"
   type: vless
@@ -592,108 +462,206 @@ proxies:
     headers:
       Host: "au1.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·加拿大2"
-  type: vless
-  server: "43.239.158.167"
-  port: 2087
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "us1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/492fbb0e1ab5996d"
-    headers:
-      Host: "us1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·加拿大1"
-  type: vless
-  server: "140.245.88.20"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "us1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/492fbb0e1ab5996d"
-    headers:
-      Host: "us1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·加拿大3"
-  type: vless
-  server: "182.237.0.114"
-  port: 8443
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "us1.1am.cc.cd"
-  network: ws
-  ws-opts:
-    path: "/492fbb0e1ab5996d"
-    headers:
-      Host: "us1.1am.cc.cd"
-  client-fingerprint: chrome
-- name: "独家·香港F1"
+- name: "独家·悉尼2"
   type: vless
   server: "103.30.76.171"
   port: 8443
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "hk7.1free.us.ci"
+  servername: "au1.1free.us.ci"
   network: ws
   ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
+    path: "/9c4e71a2d8b03f51"
     headers:
-      Host: "hk7.1free.us.ci"
+      Host: "au1.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·香港F2"
-  type: vless
-  server: "43.239.158.167"
-  port: 2087
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk7.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
-    headers:
-      Host: "hk7.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·香港F4"
-  type: vless
-  server: "129.225.190.175"
-  port: 2096
-  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
-  udp: false
-  tls: true
-  servername: "hk7.1free.us.ci"
-  network: ws
-  ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
-    headers:
-      Host: "hk7.1free.us.ci"
-  client-fingerprint: chrome
-- name: "独家·香港F3"
+- name: "独家·台湾畅用3"
   type: vless
   server: "140.245.88.20"
   port: 8443
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "hk7.1free.us.ci"
+  servername: "tw1.1free.us.ci"
   network: ws
   ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_arm64.deb"
     headers:
-      Host: "hk7.1free.us.ci"
+      Host: "tw1.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·台湾畅用2"
+  type: vless
+  server: "43.239.158.167"
+  port: 2087
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "tw1.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_arm64.deb"
+    headers:
+      Host: "tw1.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·台湾畅用4"
+  type: vless
+  server: "129.225.190.175"
+  port: 2096
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "tw1.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_arm64.deb"
+    headers:
+      Host: "tw1.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·台湾畅用1"
+  type: vless
+  server: "103.30.76.171"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "tw1.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_arm64.deb"
+    headers:
+      Host: "tw1.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·GPT流媒体专有节点3"
+  type: vless
+  server: "140.245.88.20"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk6.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    headers:
+      Host: "hk6.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·GPT流媒体专有节点2"
+  type: vless
+  server: "43.239.158.167"
+  port: 2087
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk6.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    headers:
+      Host: "hk6.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·GPT流媒体专有节点4"
+  type: vless
+  server: "129.225.190.175"
+  port: 2096
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk6.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    headers:
+      Host: "hk6.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·GPT流媒体专有节点1"
+  type: vless
+  server: "103.30.76.171"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk6.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    headers:
+      Host: "hk6.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·香港D4"
+  type: vless
+  server: "182.237.0.114"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk1.1am.cc.cd"
+  network: ws
+  ws-opts:
+    path: "/69258b95124b5273"
+    headers:
+      Host: "hk1.1am.cc.cd"
+  client-fingerprint: chrome
+- name: "独家·香港D3"
+  type: vless
+  server: "103.30.76.171"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk1.1am.cc.cd"
+  network: ws
+  ws-opts:
+    path: "/69258b95124b5273"
+    headers:
+      Host: "hk1.1am.cc.cd"
+  client-fingerprint: chrome
+- name: "独家·香港D1"
+  type: vless
+  server: "43.239.158.167"
+  port: 2087
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk1.1am.cc.cd"
+  network: ws
+  ws-opts:
+    path: "/69258b95124b5273"
+    headers:
+      Host: "hk1.1am.cc.cd"
+  client-fingerprint: chrome
+- name: "独家·香港D2"
+  type: vless
+  server: "187.79.192.182"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk1.1am.cc.cd"
+  network: ws
+  ws-opts:
+    path: "/69258b95124b5273"
+    headers:
+      Host: "hk1.1am.cc.cd"
   client-fingerprint: chrome
 - name: "独家·美东3"
   type: vless
   server: "129.225.190.175"
   port: 2096
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "us3.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/03b21243528bcea1"
+    headers:
+      Host: "us3.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·美东2"
+  type: vless
+  server: "14.198.167.222"
+  port: 8443
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
@@ -718,19 +686,19 @@ proxies:
     headers:
       Host: "us3.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·美东2"
+- name: "独家·GPT流媒体专有节点B2"
   type: vless
-  server: "14.198.167.222"
-  port: 8443
+  server: "43.239.158.167"
+  port: 2087
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "us3.1free.us.ci"
+  servername: "hk8.1free.us.ci"
   network: ws
   ws-opts:
-    path: "/03b21243528bcea1"
+    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
     headers:
-      Host: "us3.1free.us.ci"
+      Host: "hk8.1free.us.ci"
   client-fingerprint: chrome
 - name: "独家·GPT流媒体专有节点B1"
   type: vless
@@ -774,19 +742,61 @@ proxies:
     headers:
       Host: "hk8.1free.us.ci"
   client-fingerprint: chrome
-- name: "独家·GPT流媒体专有节点B2"
+- name: "独家·香港F4"
+  type: vless
+  server: "129.225.190.175"
+  port: 2096
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk7.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
+    headers:
+      Host: "hk7.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·香港F2"
   type: vless
   server: "43.239.158.167"
   port: 2087
   uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
   udp: false
   tls: true
-  servername: "hk8.1free.us.ci"
+  servername: "hk7.1free.us.ci"
   network: ws
   ws-opts:
-    path: "/dl.google.com/linux/direct/google-chrome-beta_current_amd64.deb"
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
     headers:
-      Host: "hk8.1free.us.ci"
+      Host: "hk7.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·香港F3"
+  type: vless
+  server: "140.245.88.20"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk7.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
+    headers:
+      Host: "hk7.1free.us.ci"
+  client-fingerprint: chrome
+- name: "独家·香港F1"
+  type: vless
+  server: "103.30.76.171"
+  port: 8443
+  uuid: "0bc7c8a1-fd2b-4346-8544-cb683278b8e5"
+  udp: false
+  tls: true
+  servername: "hk7.1free.us.ci"
+  network: ws
+  ws-opts:
+    path: "/dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
+    headers:
+      Host: "hk7.1free.us.ci"
   client-fingerprint: chrome
 - name: 🇳🇱 NL 352 | 参考4.6M | http
   server: 84.17.47.124
@@ -827,13 +837,6 @@ proxies:
   tls: true
   sni: 129.153.93.183
   skip-cert-verify: true
-- name: 🇷🇴 RO 85 | 参考3.2M | http
-  server: 193.176.84.19
-  port: 9002
-  type: http
-  tls: true
-  sni: 193.176.84.19
-  skip-cert-verify: true
 - name: 🇷🇴 RO 86 | http
   type: http
   server: 193.176.84.37
@@ -841,6 +844,13 @@ proxies:
   username: 'null'
   password: 'null'
   tls: true
+  skip-cert-verify: true
+- name: 🇷🇴 RO 85 | 参考3.2M | http
+  server: 193.176.84.19
+  port: 9002
+  type: http
+  tls: true
+  sni: 193.176.84.19
   skip-cert-verify: true
 - name: 🇸🇬 SG 335 | 参考8.8M | http
   server: 213.35.107.110
@@ -1068,22 +1078,5 @@ proxies:
   password: ''
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 US 1092 | 参考6.2M | http
-  type: http
-  server: 138.199.35.199
-  port: 9002
-  username: ''
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: 🇷🇴 RO 92 | 参考1.5M | http
-  type: http
-  server: 193.176.84.35
-  port: 9002
-  username: ''
-  password: ''
-  tls: true
-  sni: www.bing.com
-  skip-cert-verify: true
-proxy-groups: [{"name":"🌐 7x24.alwaysdata.net","type":"select","proxies":["DIRECT"]},{"name":"🕒 节点更新于 12-10 11:57","type":"select","proxies":["DIRECT"]},{"name":"🚀 节点选择","type":"select","proxies":["♻️ 自动选择","🔯 故障转移","🔮 负载均衡","🎯 全球直连","独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·新加坡 710.9M","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","分享·wu-8f49uvltta","独家·美国·芝加哥 XHTTP1","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 Hy2","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E2","独家·香港E4","独家·香港E1","独家·美西1","独家·美西4","独家·美西3","独家·美西2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点2","独家·香港D1","独家·香港D3","独家·香港D2","独家·香港D4","独家·悉尼2","独家·悉尼1","独家·悉尼3","独家·加拿大2","独家·加拿大1","独家·加拿大3","独家·香港F1","独家·香港F2","独家·香港F4","独家·香港F3","独家·美东3","独家·美东1","独家·美东2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·GPT流媒体专有节点B2","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 85 | 参考3.2M | http","🇷🇴 RO 86 | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http","🇺🇸 US 1092 | 参考6.2M | http","🇷🇴 RO 92 | 参考1.5M | http"]},{"name":"♻️ 自动选择","type":"url-test","proxies":["独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·新加坡 710.9M","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","分享·wu-8f49uvltta","独家·美国·芝加哥 XHTTP1","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 Hy2","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E2","独家·香港E4","独家·香港E1","独家·美西1","独家·美西4","独家·美西3","独家·美西2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点2","独家·香港D1","独家·香港D3","独家·香港D2","独家·香港D4","独家·悉尼2","独家·悉尼1","独家·悉尼3","独家·加拿大2","独家·加拿大1","独家·加拿大3","独家·香港F1","独家·香港F2","独家·香港F4","独家·香港F3","独家·美东3","独家·美东1","独家·美东2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·GPT流媒体专有节点B2","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 85 | 参考3.2M | http","🇷🇴 RO 86 | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http","🇺🇸 US 1092 | 参考6.2M | http","🇷🇴 RO 92 | 参考1.5M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"tolerance":50,"timeout":9000},{"name":"🔯 故障转移","type":"fallback","proxies":["独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·新加坡 710.9M","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","分享·wu-8f49uvltta","独家·美国·芝加哥 XHTTP1","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 Hy2","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E2","独家·香港E4","独家·香港E1","独家·美西1","独家·美西4","独家·美西3","独家·美西2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点2","独家·香港D1","独家·香港D3","独家·香港D2","独家·香港D4","独家·悉尼2","独家·悉尼1","独家·悉尼3","独家·加拿大2","独家·加拿大1","独家·加拿大3","独家·香港F1","独家·香港F2","独家·香港F4","独家·香港F3","独家·美东3","独家·美东1","独家·美东2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·GPT流媒体专有节点B2","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 85 | 参考3.2M | http","🇷🇴 RO 86 | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http","🇺🇸 US 1092 | 参考6.2M | http","🇷🇴 RO 92 | 参考1.5M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"timeout":9000},{"name":"🔮 负载均衡","type":"load-balance","proxies":["独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·新加坡 710.9M","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","分享·wu-8f49uvltta","独家·美国·芝加哥 XHTTP1","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 Hy2","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E2","独家·香港E4","独家·香港E1","独家·美西1","独家·美西4","独家·美西3","独家·美西2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点2","独家·香港D1","独家·香港D3","独家·香港D2","独家·香港D4","独家·悉尼2","独家·悉尼1","独家·悉尼3","独家·加拿大2","独家·加拿大1","独家·加拿大3","独家·香港F1","独家·香港F2","独家·香港F4","独家·香港F3","独家·美东3","独家·美东1","独家·美东2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·GPT流媒体专有节点B2","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 85 | 参考3.2M | http","🇷🇴 RO 86 | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http","🇺🇸 US 1092 | 参考6.2M | http","🇷🇴 RO 92 | 参考1.5M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"strategy":"consistent-hashing","timeout":9000},{"name":"♻️ US自动","type":"url-test","proxies":["🇺🇸 US 1078 | 参考6.1M | http","🇺🇸 US 1079 | 参考3.4M | http","分享·wu-8f49uvltta","独家·美国·芝加哥 XHTTP1","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 Hy2","独家·美西1","独家·美西4","独家·美西3","独家·美西2","独家·美东3","独家·美东1","独家·美东2","🇺🇸 US 1080 | 参考3.9M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇺🇸 US 1085 | http","🇺🇸 US 1087 | http","🇺🇸 US 1088 | 参考5.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇺🇸 US 1091 | 参考6.2M | http","🇺🇸 US 1092 | 参考6.2M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"tolerance":50,"timeout":9000},{"name":"♻️ AI自动","type":"url-test","proxies":["独家·美国·芝加哥 Hy2","独家·日本·Skyline Hy2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点2","独家·加拿大2","独家·加拿大1","独家·加拿大3","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·GPT流媒体专有节点B2"],"url":"https://chatgpt.com/","interval":300,"tolerance":50,"timeout":9000},{"name":"🤖 AI平台","type":"select","proxies":["♻️ AI自动","🚀 节点选择","独家·美国·芝加哥 Hy2","独家·日本·Skyline Hy2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点2","独家·加拿大2","独家·加拿大1","独家·加拿大3","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·GPT流媒体专有节点B2"]},{"name":"📹 油管视频","type":"select","proxies":["🚀 节点选择","🇺🇸 US 1087 | http","🇺🇸 US 1090 | 参考3.0M | http","🇺🇸 US 1091 | 参考6.2M | http"]},{"name":"🎥 奈飞视频","type":"select","proxies":["🚀 节点选择","🇷🇴 RO 86 | http","🇺🇸 US 1087 | http","🇳🇱 NL 113 | 11.2M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇺🇸 US 1091 | 参考6.2M | http"]},{"name":"📲 电报消息","type":"select","proxies":["🚀 节点选择"]},{"name":"🎯 全球直连","type":"select","proxies":["DIRECT"]},{"name":"🛑 广告拦截","type":"select","proxies":["REJECT","DIRECT"]},{"name":"🐟 漏网之鱼","type":"select","proxies":["🚀 节点选择","🎯 全球直连"]}]
+proxy-groups: [{"name":"🌐 7x24.alwaysdata.net","type":"select","proxies":["DIRECT"]},{"name":"🕒 节点更新于 12-10 11:57","type":"select","proxies":["DIRECT"]},{"name":"🚀 节点选择","type":"select","proxies":["♻️ 自动选择","🔯 故障转移","🔮 负载均衡","🎯 全球直连","独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·新加坡 710.9M","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","独家·日本·家宽 ·16","独家·日本·家宽 ·17","独家·日本·家宽 ·18","独家·日本·家宽 ·19","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP1","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E1","独家·香港E4","独家·香港E2","独家·加拿大3","独家·加拿大1","独家·加拿大2","独家·悉尼1","独家·悉尼3","独家·悉尼2","独家·台湾畅用3","独家·台湾畅用2","独家·台湾畅用4","独家·台湾畅用1","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点1","独家·香港D4","独家·香港D3","独家·香港D1","独家·香港D2","独家·美东3","独家·美东2","独家·美东1","独家·GPT流媒体专有节点B2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·香港F4","独家·香港F2","独家·香港F3","独家·香港F1","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 86 | http","🇷🇴 RO 85 | 参考3.2M | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http"]},{"name":"♻️ 自动选择","type":"url-test","proxies":["独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·新加坡 710.9M","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","独家·日本·家宽 ·16","独家·日本·家宽 ·17","独家·日本·家宽 ·18","独家·日本·家宽 ·19","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP1","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E1","独家·香港E4","独家·香港E2","独家·加拿大3","独家·加拿大1","独家·加拿大2","独家·悉尼1","独家·悉尼3","独家·悉尼2","独家·台湾畅用3","独家·台湾畅用2","独家·台湾畅用4","独家·台湾畅用1","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点1","独家·香港D4","独家·香港D3","独家·香港D1","独家·香港D2","独家·美东3","独家·美东2","独家·美东1","独家·GPT流媒体专有节点B2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·香港F4","独家·香港F2","独家·香港F3","独家·香港F1","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 86 | http","🇷🇴 RO 85 | 参考3.2M | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"tolerance":50,"timeout":9000},{"name":"🔯 故障转移","type":"fallback","proxies":["独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·新加坡 710.9M","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","独家·日本·家宽 ·16","独家·日本·家宽 ·17","独家·日本·家宽 ·18","独家·日本·家宽 ·19","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP1","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E1","独家·香港E4","独家·香港E2","独家·加拿大3","独家·加拿大1","独家·加拿大2","独家·悉尼1","独家·悉尼3","独家·悉尼2","独家·台湾畅用3","独家·台湾畅用2","独家·台湾畅用4","独家·台湾畅用1","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点1","独家·香港D4","独家·香港D3","独家·香港D1","独家·香港D2","独家·美东3","独家·美东2","独家·美东1","独家·GPT流媒体专有节点B2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·香港F4","独家·香港F2","独家·香港F3","独家·香港F1","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 86 | http","🇷🇴 RO 85 | 参考3.2M | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"timeout":9000},{"name":"🔮 负载均衡","type":"load-balance","proxies":["独家·新加坡 6.4M","独家·日本·家宽","独家·日本·家宽 ·2","独家·日本·家宽 ·3","独家·新加坡 710.9M","独家·日本·家宽 ·4","独家·日本·家宽 ·5","独家·日本·家宽 ·6","独家·日本·家宽 ·7","独家·日本·家宽 ·8","独家·日本·家宽 ·9","独家·日本·家宽 ·10","独家·韩国","独家·日本·家宽 ·11","独家·日本·家宽 ·12","独家·日本·家宽 ·13","独家·日本·家宽 ·14","独家·日本·家宽 ·15","独家·日本·家宽 ·16","独家·日本·家宽 ·17","独家·日本·家宽 ·18","独家·日本·家宽 ·19","🇺🇸 US 1078 | 参考6.1M | http","🇷🇴 RO 84 | 参考3.8M | http","🇺🇸 US 1079 | 参考3.4M | http","🇱🇻 LV 13 | 参考4.0M | http","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP1","独家·日本·Skyline Hy2","独家·香港E3","独家·香港E1","独家·香港E4","独家·香港E2","独家·加拿大3","独家·加拿大1","独家·加拿大2","独家·悉尼1","独家·悉尼3","独家·悉尼2","独家·台湾畅用3","独家·台湾畅用2","独家·台湾畅用4","独家·台湾畅用1","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点1","独家·香港D4","独家·香港D3","独家·香港D1","独家·香港D2","独家·美东3","独家·美东2","独家·美东1","独家·GPT流媒体专有节点B2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4","独家·香港F4","独家·香港F2","独家·香港F3","独家·香港F1","🇳🇱 NL 352 | 参考4.6M | http","🇧🇦 BA 05 | http","🇱🇹 LT 31 | 参考0.0M | http","🇱🇻 LV 14 | 参考3.7M | http","🇺🇸 US 1080 | 参考3.9M | http","🇷🇴 RO 86 | http","🇷🇴 RO 85 | 参考3.2M | http","🇸🇬 SG 335 | 参考8.8M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇮🇱 IL 09 | 参考4.0M | http","🇷🇴 RO 87 | 参考3.8M | http","🇷🇴 RO 89 | 参考3.1M | http","🇩🇪 DE 423 | 参考4.0M | http","🇭🇰 HK 354 | http","🇩🇪 DE 424 | 参考2.7M | http","🇺🇸 US 1085 | http","🇷🇴 RO 91 | 参考1.4M | http","🇳🇱 NL 353 | 参考5.0M | http","🇸🇬 SG 336 | 参考30.4M | http","🇩🇪 DE 425 | http","🇺🇸 US 1087 | http","🇫🇷 FR 183 | 参考4.0M | hysteria","🇳🇱 NL 113 | 11.2M | http","🇺🇸 US 1088 | 参考5.0M | http","🇭🇰 HK 355 | 参考118.0M | http","🇷🇺 RU 98 | 参考2.7M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇫🇷 FR 184 | http","🇺🇸 US 1091 | 参考6.2M | http","🇳🇱 NL 357 | 参考0.0M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"strategy":"consistent-hashing","timeout":9000},{"name":"♻️ US自动","type":"url-test","proxies":["🇺🇸 US 1078 | 参考6.1M | http","🇺🇸 US 1079 | 参考3.4M | http","独家·美国·芝加哥 XHTTP4","独家·美国·芝加哥 XHTTP3","独家·美国·芝加哥 XHTTP2","独家·美国·芝加哥 XHTTP1","独家·美东3","独家·美东2","独家·美东1","🇺🇸 US 1080 | 参考3.9M | http","🇺🇸 US 1081 | 参考0.1M | http","🇺🇸 US 1082 | http","🇺🇸 US 1083 | 参考5.7M | http","🇺🇸 US 1084 | http","🇺🇸 US 1085 | http","🇺🇸 US 1087 | http","🇺🇸 US 1088 | 参考5.0M | http","🇺🇸 US 1089 | 参考6.1M | http","🇺🇸 US 1090 | 参考3.0M | http","🇺🇸 US 1091 | 参考6.2M | http"],"url":"https://www.gstatic.com/generate_204","interval":300,"tolerance":50,"timeout":9000},{"name":"♻️ AI自动","type":"url-test","proxies":["独家·日本·Skyline Hy2","独家·加拿大3","独家·加拿大1","独家·加拿大2","独家·台湾畅用3","独家·台湾畅用2","独家·台湾畅用4","独家·台湾畅用1","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点B2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4"],"url":"https://chatgpt.com/","interval":300,"tolerance":50,"timeout":9000},{"name":"🤖 AI平台","type":"select","proxies":["♻️ AI自动","🚀 节点选择","独家·日本·Skyline Hy2","独家·加拿大3","独家·加拿大1","独家·加拿大2","独家·台湾畅用3","独家·台湾畅用2","独家·台湾畅用4","独家·台湾畅用1","独家·GPT流媒体专有节点3","独家·GPT流媒体专有节点2","独家·GPT流媒体专有节点4","独家·GPT流媒体专有节点1","独家·GPT流媒体专有节点B2","独家·GPT流媒体专有节点B1","独家·GPT流媒体专有节点B3","独家·GPT流媒体专有节点B4"]},{"name":"📹 油管视频","type":"select","proxies":["🚀 节点选择","🇺🇸 US 1087 | http","🇺🇸 US 1090 | 参考3.0M | http","🇺🇸 US 1091 | 参考6.2M | http"]},{"name":"🎥 奈飞视频","type":"select","proxies":["🚀 节点选择","🇷🇴 RO 86 | http","🇺🇸 US 1087 | http","🇳🇱 NL 113 | 11.2M | http","🇳🇱 NL 355 | 参考4.0M | http","🇺🇸 US 1090 | 参考3.0M | http","🇩🇪 DE 63 | 14.4M | http","🇺🇸 US 1091 | 参考6.2M | http"]},{"name":"📲 电报消息","type":"select","proxies":["🚀 节点选择"]},{"name":"🎯 全球直连","type":"select","proxies":["DIRECT"]},{"name":"🛑 广告拦截","type":"select","proxies":["REJECT","DIRECT"]},{"name":"🐟 漏网之鱼","type":"select","proxies":["🚀 节点选择","🎯 全球直连"]}]
 rules: ["DOMAIN-SUFFIX,localhost,DIRECT","IP-CIDR,127.0.0.0/8,DIRECT,no-resolve","IP-CIDR,10.0.0.0/8,DIRECT,no-resolve","IP-CIDR,172.16.0.0/12,DIRECT,no-resolve","IP-CIDR,192.168.0.0/16,DIRECT,no-resolve","IP-CIDR,169.254.0.0/16,DIRECT,no-resolve","IP-CIDR,100.64.0.0/10,DIRECT,no-resolve","IP-CIDR,224.0.0.0/4,DIRECT,no-resolve","IP-CIDR6,fc00::/7,DIRECT,no-resolve","IP-CIDR6,fe80::/10,DIRECT,no-resolve","DOMAIN-SUFFIX,7x24.alwaysdata.net,DIRECT","DOMAIN-SUFFIX,ad.doubleclick.net,🛑 广告拦截","DOMAIN-SUFFIX,doubleclick.net,🛑 广告拦截","DOMAIN-SUFFIX,googleadservices.com,🛑 广告拦截","DOMAIN-SUFFIX,googlesyndication.com,🛑 广告拦截","DOMAIN-SUFFIX,google-analytics.com,🛑 广告拦截","DOMAIN-SUFFIX,googletagmanager.com,🛑 广告拦截","DOMAIN-SUFFIX,umeng.com,🛑 广告拦截","DOMAIN-SUFFIX,cnzz.com,🛑 广告拦截","DOMAIN-SUFFIX,admaster.com.cn,🛑 广告拦截","DOMAIN-SUFFIX,miaozhen.com,🛑 广告拦截","DOMAIN-SUFFIX,alimama.com,🛑 广告拦截","DOMAIN-SUFFIX,tanx.com,🛑 广告拦截","DOMAIN-SUFFIX,cpro.baidu.com,🛑 广告拦截","DOMAIN-SUFFIX,pos.baidu.com,🛑 广告拦截","DOMAIN-SUFFIX,union.baidu.com,🛑 广告拦截","DOMAIN-SUFFIX,mmstat.com,🛑 广告拦截","DOMAIN-SUFFIX,ads.youtube.com,🛑 广告拦截","DOMAIN-SUFFIX,openai.com,🤖 AI平台","DOMAIN-SUFFIX,chatgpt.com,🤖 AI平台","DOMAIN-SUFFIX,oaistatic.com,🤖 AI平台","DOMAIN-SUFFIX,oaiusercontent.com,🤖 AI平台","DOMAIN-SUFFIX,anthropic.com,🤖 AI平台","DOMAIN-SUFFIX,claude.ai,🤖 AI平台","DOMAIN-SUFFIX,gemini.google.com,🤖 AI平台","DOMAIN-SUFFIX,ai.google.dev,🤖 AI平台","DOMAIN-SUFFIX,aistudio.google.com,🤖 AI平台","DOMAIN-SUFFIX,perplexity.ai,🤖 AI平台","DOMAIN-SUFFIX,poe.com,🤖 AI平台","DOMAIN-SUFFIX,midjourney.com,🤖 AI平台","DOMAIN-SUFFIX,openrouter.ai,🤖 AI平台","DOMAIN-SUFFIX,youtube.com,📹 油管视频","DOMAIN-SUFFIX,youtu.be,📹 油管视频","DOMAIN-SUFFIX,ytimg.com,📹 油管视频","DOMAIN-SUFFIX,googlevideo.com,📹 油管视频","DOMAIN-SUFFIX,ggpht.com,📹 油管视频","DOMAIN-SUFFIX,youtubekids.com,📹 油管视频","DOMAIN-SUFFIX,youtubemusic.com,📹 油管视频","DOMAIN-SUFFIX,netflix.com,🎥 奈飞视频","DOMAIN-SUFFIX,netflix.net,🎥 奈飞视频","DOMAIN-SUFFIX,nflxext.com,🎥 奈飞视频","DOMAIN-SUFFIX,nflximg.com,🎥 奈飞视频","DOMAIN-SUFFIX,nflxso.net,🎥 奈飞视频","DOMAIN-SUFFIX,nflxvideo.net,🎥 奈飞视频","DOMAIN-SUFFIX,fast.com,🎥 奈飞视频","DOMAIN-SUFFIX,telegram.org,📲 电报消息","DOMAIN-SUFFIX,telegram.me,📲 电报消息","DOMAIN-SUFFIX,t.me,📲 电报消息","DOMAIN-SUFFIX,telegra.ph,📲 电报消息","DOMAIN-SUFFIX,telesco.pe,📲 电报消息","DOMAIN-SUFFIX,telegram.dog,📲 电报消息","GEOIP,CN,🎯 全球直连","MATCH,🐟 漏网之鱼"]
