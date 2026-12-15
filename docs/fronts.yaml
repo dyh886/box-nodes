@@ -1,8 +1,10 @@
 proxies:
-- name: HK-Hong Kong-9282423-rhih
+- name: AL-Tirana-922503-rbib
   type: http
-  server: 119.28.24.235
-  port: 3128
+  server: 91.92.250.33
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: 🇺🇸 US 1055 | 参考2.0M | http
@@ -20,4 +22,39 @@ proxies:
   type: http
   password: None
   tls: true
+  skip-cert-verify: true
+- name: FR-Gravelines-9817415-rplp
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: VN-Kiến Hưng-h-318411319-rlly
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: TH-Bangkok-h-8323618-rlll
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: DE-Nuremberg-9699412-rlio
+  type: http
+  server: 159.69.94.125
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: JP-Tokyo-1372379-rpii
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: fan.571589.xyz
   skip-cert-verify: true
