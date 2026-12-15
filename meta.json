@@ -1,8 +1,19 @@
 {
-  "updatedAt": 1796412344,
-  "updatedAtISO": "2026-12-04T19:25:44Z",
-  "frontCount": 20,
-  "chainCount": 20,
-  "mode": "chain-nodes (phone url-tests whole chains)",
-  "note": "Landing credentials stay inside the whitelisted subscription."
+  "updatedAt": 1797345250,
+  "updatedAtISO": "2026-12-15T14:34:10Z",
+  "frontCount": 8,
+  "stats": {
+    "raw": 281,
+    "kept": 24,
+    "byType": {
+      "vless": 24
+    },
+    "stablePassed": 8,
+    "poolKept": 8
+  },
+  "note": "Node pool only. Landing credentials are not published.",
+  "endpoints": {
+    "provider": "https://dyh886.github.io/box-nodes/fronts.yaml",
+    "pages": "https://dyh886.github.io/box-nodes/"
+  }
 }
