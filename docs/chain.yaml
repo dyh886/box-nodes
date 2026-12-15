@@ -4,10 +4,11 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: HK-Hong Kong-9282423-rhih
+- name: 🇺🇸 US 1060 | 参考4.7M | http
+  server: 23.133.176.14
+  port: 443
   type: http
-  server: 119.28.24.235
-  port: 3128
+  password: None
   tls: true
   skip-cert-verify: true
 - name: 🇺🇸 US 1055 | 参考2.0M | http
@@ -19,35 +20,17 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 129.153.93.183
-- name: US-Harrison-25326-rrfl
-  type: socks5
-  server: 66.253.2.69
-  port: 62000
-  username: u_rb1dba2
-  password: l1tlrdx52v
-- name: 🇺🇸 US 1060 | 参考4.7M | http
-  server: 23.133.176.14
-  port: 443
+- name: FR-Gravelines-9817415-rplp
   type: http
-  password: None
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Irvine-24714113-rifl
+- name: AL-Tirana-922503-rbib
   type: http
-  server: 38.247.141.135
-  port: 443
-  tls: true
-  sni: 38.247.141.135
-  skip-cert-verify: true
-- name: US-Santa Clara-h-23020017-rrbo
-  type: socks5
-  server: 23.230.200.176
-  port: 62000
-  username: u1f0cijj
-  password: ppyefe3k
-- name: US-Dallas-1331761-rfho
-  type: http
-  server: 23.133.176.14
+  server: 91.92.250.33
   port: 443
   username: 'null'
   password: 'null'
@@ -68,6 +51,12 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: TH-Bangkok-h-8323618-rlll
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
 - name: SG-Singapore-1602393-ryhi
   type: http
   server: 43.160.239.37
@@ -75,86 +64,14 @@ proxies:
   tls: true
   sni: 43.160.239.37
   skip-cert-verify: true
-- name: FR-Gravelines-9817415-rplp
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US-Santa Clara-h-23020024-rrpk
-  type: socks5
-  server: 23.230.200.249
-  port: 62000
-  username: kingstar123
-  password: kingstar123++
-- name: MX-Mexico City-h-1941653-rlhr
-  type: socks5
-  server: 94.194.165.32
-  port: 62000
-  username: QyVdo5ks
-  password: lcFa8dTH
-- name: 🇯🇵 JP 228 | 参考3.4M | http
-  server: 133.18.200.207
-  port: 343
-  type: http
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 US 1073 | 参考2.8M | http
-  type: http
-  server: 162.243.146.243
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a2f392f3.acsnet.co
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US-Irvine-24714113-rfrh
-  type: http
-  server: 38.247.141.135
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: TH-Bangkok-h-8323618-rlll
-  type: socks5
-  server: 87.83.236.186
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: DE-Nuremberg-9699412-rlio
-  type: http
-  server: 159.69.94.125
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP-Tokyo-1372379-rpii
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: fan.571589.xyz
-  skip-cert-verify: true
-- name: C01-HK
+- name: C01-US
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: HK-Hong Kong-9282423-rhih
+  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
 - name: C02-US
   type: ss
   server: 107.172.186.223
@@ -163,71 +80,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
-- name: C03-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: US-Harrison-25326-rrfl
-- name: C04-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
-- name: C05-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: US-Irvine-24714113-rifl
-- name: C06-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: US-Santa Clara-h-23020017-rrbo
-- name: C07-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: US-Dallas-1331761-rfho
-- name: C08-VN
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
-- name: C09-MX
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
-- name: C10-SG
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: SG-Singapore-1602393-ryhi
-- name: C11-FR
+- name: C03-FR
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -235,39 +88,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: FR-Gravelines-9817415-rplp
-- name: C12-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: US-Santa Clara-h-23020024-rrpk
-- name: C13-MX
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: MX-Mexico City-h-1941653-rlhr
-- name: C14-JP
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇯🇵 JP 228 | 参考3.4M | http
-- name: C15-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇺🇸 US 1073 | 参考2.8M | http
-- name: C16-AL
+- name: C04-AL
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -275,15 +96,23 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: AL-Tirana-922503-rbib
-- name: C17-US
+- name: C05-VN
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: US-Irvine-24714113-rfrh
-- name: C18-TH
+  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
+- name: C06-MX
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
+- name: C07-TH
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -291,22 +120,14 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: TH-Bangkok-h-8323618-rlll
-- name: C19-DE
+- name: C08-SG
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: DE-Nuremberg-9699412-rlio
-- name: C20-JP
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: JP-Tokyo-1372379-rpii
+  dialer-proxy: SG-Singapore-1602393-ryhi
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -323,26 +144,14 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - C01-HK
+  - C01-US
   - C02-US
-  - C03-US
-  - C04-US
-  - C05-US
-  - C06-US
-  - C07-US
-  - C08-VN
-  - C09-MX
-  - C10-SG
-  - C11-FR
-  - C12-US
-  - C13-MX
-  - C14-JP
-  - C15-US
-  - C16-AL
-  - C17-US
-  - C18-TH
-  - C19-DE
-  - C20-JP
+  - C03-FR
+  - C04-AL
+  - C05-VN
+  - C06-MX
+  - C07-TH
+  - C08-SG
 - name: 代理
   type: select
   default: 链自动
@@ -354,26 +163,14 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - HK-Hong Kong-9282423-rhih
-  - 🇺🇸 US 1055 | 参考2.0M | http
-  - US-Harrison-25326-rrfl
   - 🇺🇸 US 1060 | 参考4.7M | http
-  - US-Irvine-24714113-rifl
-  - US-Santa Clara-h-23020017-rrbo
-  - US-Dallas-1331761-rfho
+  - 🇺🇸 US 1055 | 参考2.0M | http
+  - FR-Gravelines-9817415-rplp
+  - AL-Tirana-922503-rbib
   - VN-Kiến Hưng-h-318411319-rlly
   - 🇲🇽 MX 07 | 4.1M | http
-  - SG-Singapore-1602393-ryhi
-  - FR-Gravelines-9817415-rplp
-  - US-Santa Clara-h-23020024-rrpk
-  - MX-Mexico City-h-1941653-rlhr
-  - 🇯🇵 JP 228 | 参考3.4M | http
-  - 🇺🇸 US 1073 | 参考2.8M | http
-  - AL-Tirana-922503-rbib
-  - US-Irvine-24714113-rfrh
   - TH-Bangkok-h-8323618-rlll
-  - DE-Nuremberg-9699412-rlio
-  - JP-Tokyo-1372379-rpii
+  - SG-Singapore-1602393-ryhi
 - name: 前置自动
   type: url-test
   url: http://cp.cloudflare.com/generate_204
