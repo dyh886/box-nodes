@@ -13,30 +13,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 129.153.93.183
-- name: 🇺🇸 US 1060 | 参考4.7M | http
-  server: 23.133.176.14
-  port: 443
-  type: http
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: 🇲🇽 MX 07 | 4.1M | http
-  port: 443
-  server: 45.134.9.41
-  skip-cert-verify: true
-  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: FR-Gravelines-9817415-rplp
   type: http
   server: 87.98.174.157
@@ -57,13 +33,30 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
-- name: SG-Singapore-1602393-ryhi
+- name: AL-Tirana-922503-rbib
   type: http
-  server: 43.160.239.37
+  server: 91.92.250.33
   port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 43.160.239.37
   skip-cert-verify: true
+- name: 🇺🇸 US 1060 | 参考4.7M | http
+  server: 23.133.176.14
+  port: 443
+  type: http
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: 🇲🇽 MX 07 | 4.1M | http
+  port: 443
+  server: 45.134.9.41
+  skip-cert-verify: true
+  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 - name: C01-US
   type: ss
   server: 107.172.186.223
@@ -72,31 +65,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
-- name: C02-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
-- name: C03-MX
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
-- name: C04-AL
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: AL-Tirana-922503-rbib
-- name: C05-FR
+- name: C02-FR
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -104,7 +73,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: FR-Gravelines-9817415-rplp
-- name: C06-TH
+- name: C03-TH
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -112,7 +81,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: TH-Bangkok-h-8323618-rlll
-- name: C07-VN
+- name: C04-VN
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -120,14 +89,30 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
-- name: C08-SG
+- name: C05-AL
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: SG-Singapore-1602393-ryhi
+  dialer-proxy: AL-Tirana-922503-rbib
+- name: C06-US
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
+- name: C07-MX
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -145,13 +130,12 @@ proxy-groups:
   lazy: false
   proxies:
   - C01-US
-  - C02-US
-  - C03-MX
-  - C04-AL
-  - C05-FR
-  - C06-TH
-  - C07-VN
-  - C08-SG
+  - C02-FR
+  - C03-TH
+  - C04-VN
+  - C05-AL
+  - C06-US
+  - C07-MX
 - name: 代理
   type: select
   default: 链自动
@@ -164,13 +148,12 @@ proxy-groups:
   type: select
   proxies: &id001
   - 🇺🇸 US 1055 | 参考2.0M | http
-  - 🇺🇸 US 1060 | 参考4.7M | http
-  - 🇲🇽 MX 07 | 4.1M | http
-  - AL-Tirana-922503-rbib
   - FR-Gravelines-9817415-rplp
   - TH-Bangkok-h-8323618-rlll
   - VN-Kiến Hưng-h-318411319-rlly
-  - SG-Singapore-1602393-ryhi
+  - AL-Tirana-922503-rbib
+  - 🇺🇸 US 1060 | 参考4.7M | http
+  - 🇲🇽 MX 07 | 4.1M | http
 - name: 前置自动
   type: url-test
   url: http://cp.cloudflare.com/generate_204
