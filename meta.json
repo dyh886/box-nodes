@@ -1,15 +1,15 @@
 {
-  "updatedAt": 1797408766,
-  "updatedAtISO": "2026-12-16T08:12:46Z",
-  "frontCount": 7,
+  "updatedAt": 1797434785,
+  "updatedAtISO": "2026-12-16T15:26:25Z",
+  "frontCount": 5,
   "stats": {
-    "raw": 291,
+    "raw": 268,
     "kept": 24,
     "byType": {
       "vless": 24
     },
-    "stablePassed": 7,
-    "poolKept": 7
+    "stablePassed": 5,
+    "poolKept": 5
   },
   "note": "Node pool only. Landing credentials are not published.",
   "endpoints": {
