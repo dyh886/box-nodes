@@ -4,6 +4,19 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: 🇺🇸 US 1060 | 参考4.7M | http
+  server: 23.133.176.14
+  port: 443
+  type: http
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: TH-Bangkok-h-8323618-rlll
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
 - name: 🇺🇸 US 1055 | 参考2.0M | http
   type: http
   server: 129.153.93.183
@@ -13,26 +26,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 129.153.93.183
-- name: FR-Gravelines-9817415-rplp
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: TH-Bangkok-h-8323618-rlll
-  type: socks5
-  server: 87.83.236.186
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: VN-Kiến Hưng-h-318411319-rlly
-  type: socks5
-  server: 103.184.113.190
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
 - name: AL-Tirana-922503-rbib
   type: http
   server: 91.92.250.33
@@ -41,11 +34,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 US 1060 | 参考4.7M | http
-  server: 23.133.176.14
-  port: 443
+- name: FR-Gravelines-9817415-rplp
   type: http
-  password: None
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: 🇲🇽 MX 07 | 4.1M | http
@@ -57,6 +51,12 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: VN-Kiến Hưng-h-318411319-rlly
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
 - name: C01-US
   type: ss
   server: 107.172.186.223
@@ -64,16 +64,8 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
-- name: C02-FR
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: FR-Gravelines-9817415-rplp
-- name: C03-TH
+  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
+- name: C02-TH
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -81,15 +73,15 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: TH-Bangkok-h-8323618-rlll
-- name: C04-VN
+- name: C03-US
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
-- name: C05-AL
+  dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
+- name: C04-AL
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -97,15 +89,15 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: AL-Tirana-922503-rbib
-- name: C06-US
+- name: C05-FR
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
-- name: C07-MX
+  dialer-proxy: FR-Gravelines-9817415-rplp
+- name: C06-MX
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -113,6 +105,14 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
+- name: C07-VN
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -130,12 +130,12 @@ proxy-groups:
   lazy: false
   proxies:
   - C01-US
-  - C02-FR
-  - C03-TH
-  - C04-VN
-  - C05-AL
-  - C06-US
-  - C07-MX
+  - C02-TH
+  - C03-US
+  - C04-AL
+  - C05-FR
+  - C06-MX
+  - C07-VN
 - name: 代理
   type: select
   default: 链自动
@@ -147,13 +147,13 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - 🇺🇸 US 1055 | 参考2.0M | http
-  - FR-Gravelines-9817415-rplp
-  - TH-Bangkok-h-8323618-rlll
-  - VN-Kiến Hưng-h-318411319-rlly
-  - AL-Tirana-922503-rbib
   - 🇺🇸 US 1060 | 参考4.7M | http
+  - TH-Bangkok-h-8323618-rlll
+  - 🇺🇸 US 1055 | 参考2.0M | http
+  - AL-Tirana-922503-rbib
+  - FR-Gravelines-9817415-rplp
   - 🇲🇽 MX 07 | 4.1M | http
+  - VN-Kiến Hưng-h-318411319-rlly
 - name: 前置自动
   type: url-test
   url: http://cp.cloudflare.com/generate_204
