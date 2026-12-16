@@ -4,13 +4,6 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇺🇸 US 1060 | 参考4.7M | http
-  server: 23.133.176.14
-  port: 443
-  type: http
-  password: None
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸 US 1055 | 参考2.0M | http
   type: http
   server: 129.153.93.183
@@ -20,28 +13,13 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 129.153.93.183
-- name: FR-Gravelines-9817415-rplp
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
+- name: 🇺🇸 US 1060 | 参考4.7M | http
+  server: 23.133.176.14
   port: 443
-  username: 'null'
-  password: 'null'
+  type: http
+  password: None
   tls: true
   skip-cert-verify: true
-- name: VN-Kiến Hưng-h-318411319-rlly
-  type: socks5
-  server: 103.184.113.190
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
 - name: 🇲🇽 MX 07 | 4.1M | http
   port: 443
   server: 45.134.9.41
@@ -51,12 +29,34 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: AL-Tirana-922503-rbib
+  type: http
+  server: 91.92.250.33
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: FR-Gravelines-9817415-rplp
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: TH-Bangkok-h-8323618-rlll
   type: socks5
   server: 87.83.236.186
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: VN-Kiến Hưng-h-318411319-rlly
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
 - name: SG-Singapore-1602393-ryhi
   type: http
   server: 43.160.239.37
@@ -71,7 +71,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
+  dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
 - name: C02-US
   type: ss
   server: 107.172.186.223
@@ -79,15 +79,15 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
-- name: C03-FR
+  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
+- name: C03-MX
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: FR-Gravelines-9817415-rplp
+  dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
 - name: C04-AL
   type: ss
   server: 107.172.186.223
@@ -96,23 +96,15 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: AL-Tirana-922503-rbib
-- name: C05-VN
+- name: C05-FR
   type: ss
   server: 107.172.186.223
   port: 19443
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
-  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
-- name: C06-MX
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
-- name: C07-TH
+  dialer-proxy: FR-Gravelines-9817415-rplp
+- name: C06-TH
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -120,6 +112,14 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: TH-Bangkok-h-8323618-rlll
+- name: C07-VN
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
 - name: C08-SG
   type: ss
   server: 107.172.186.223
@@ -146,11 +146,11 @@ proxy-groups:
   proxies:
   - C01-US
   - C02-US
-  - C03-FR
+  - C03-MX
   - C04-AL
-  - C05-VN
-  - C06-MX
-  - C07-TH
+  - C05-FR
+  - C06-TH
+  - C07-VN
   - C08-SG
 - name: 代理
   type: select
@@ -163,13 +163,13 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - 🇺🇸 US 1060 | 参考4.7M | http
   - 🇺🇸 US 1055 | 参考2.0M | http
-  - FR-Gravelines-9817415-rplp
-  - AL-Tirana-922503-rbib
-  - VN-Kiến Hưng-h-318411319-rlly
+  - 🇺🇸 US 1060 | 参考4.7M | http
   - 🇲🇽 MX 07 | 4.1M | http
+  - AL-Tirana-922503-rbib
+  - FR-Gravelines-9817415-rplp
   - TH-Bangkok-h-8323618-rlll
+  - VN-Kiến Hưng-h-318411319-rlly
   - SG-Singapore-1602393-ryhi
 - name: 前置自动
   type: url-test
