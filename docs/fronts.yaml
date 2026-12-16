@@ -8,30 +8,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 129.153.93.183
-- name: 🇺🇸 US 1060 | 参考4.7M | http
-  server: 23.133.176.14
-  port: 443
-  type: http
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: 🇲🇽 MX 07 | 4.1M | http
-  port: 443
-  server: 45.134.9.41
-  skip-cert-verify: true
-  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: FR-Gravelines-9817415-rplp
   type: http
   server: 87.98.174.157
@@ -52,10 +28,27 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
-- name: SG-Singapore-1602393-ryhi
+- name: AL-Tirana-922503-rbib
   type: http
-  server: 43.160.239.37
+  server: 91.92.250.33
   port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 43.160.239.37
   skip-cert-verify: true
+- name: 🇺🇸 US 1060 | 参考4.7M | http
+  server: 23.133.176.14
+  port: 443
+  type: http
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: 🇲🇽 MX 07 | 4.1M | http
+  port: 443
+  server: 45.134.9.41
+  skip-cert-verify: true
+  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
