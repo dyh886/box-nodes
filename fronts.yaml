@@ -1,4 +1,13 @@
 proxies:
+- name: 🇺🇸 US 1055 | 参考2.0M | http
+  type: http
+  server: 129.153.93.183
+  port: 443
+  username: 'null'
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  sni: 129.153.93.183
 - name: 🇺🇸 US 1060 | 参考4.7M | http
   server: 23.133.176.14
   port: 443
@@ -12,23 +21,6 @@ proxies:
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: 🇺🇸 US 1055 | 参考2.0M | http
-  type: http
-  server: 129.153.93.183
-  port: 443
-  username: 'null'
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  sni: 129.153.93.183
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: FR-Gravelines-9817415-rplp
   type: http
   server: 87.98.174.157
@@ -52,3 +44,11 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
+- name: AL-Tirana-922503-rbib
+  type: http
+  server: 91.92.250.33
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
