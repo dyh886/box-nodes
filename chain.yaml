@@ -4,6 +4,15 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: 🇺🇸 US 1055 | 参考2.0M | http
+  type: http
+  server: 129.153.93.183
+  port: 443
+  username: 'null'
+  password: 'null'
+  skip-cert-verify: true
+  tls: true
+  sni: 129.153.93.183
 - name: 🇺🇸 US 1060 | 参考4.7M | http
   server: 23.133.176.14
   port: 443
@@ -17,23 +26,6 @@ proxies:
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: 🇺🇸 US 1055 | 参考2.0M | http
-  type: http
-  server: 129.153.93.183
-  port: 443
-  username: 'null'
-  password: 'null'
-  skip-cert-verify: true
-  tls: true
-  sni: 129.153.93.183
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: FR-Gravelines-9817415-rplp
   type: http
   server: 87.98.174.157
@@ -57,6 +49,14 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
+- name: AL-Tirana-922503-rbib
+  type: http
+  server: 91.92.250.33
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: C01-US
   type: ss
   server: 107.172.186.223
@@ -64,8 +64,16 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
+  dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
+- name: C02-US
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
   dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
-- name: C02-TH
+- name: C03-TH
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -73,23 +81,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: TH-Bangkok-h-8323618-rlll
-- name: C03-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇺🇸 US 1055 | 参考2.0M | http
-- name: C04-AL
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: AL-Tirana-922503-rbib
-- name: C05-FR
+- name: C04-FR
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -97,7 +89,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: FR-Gravelines-9817415-rplp
-- name: C06-MX
+- name: C05-MX
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -105,7 +97,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: 🇲🇽 MX 07 | 4.1M | http
-- name: C07-VN
+- name: C06-VN
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -113,6 +105,14 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
+- name: C07-AL
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: AL-Tirana-922503-rbib
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -130,12 +130,12 @@ proxy-groups:
   lazy: false
   proxies:
   - C01-US
-  - C02-TH
-  - C03-US
-  - C04-AL
-  - C05-FR
-  - C06-MX
-  - C07-VN
+  - C02-US
+  - C03-TH
+  - C04-FR
+  - C05-MX
+  - C06-VN
+  - C07-AL
 - name: 代理
   type: select
   default: 链自动
@@ -147,13 +147,13 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
+  - 🇺🇸 US 1055 | 参考2.0M | http
   - 🇺🇸 US 1060 | 参考4.7M | http
   - TH-Bangkok-h-8323618-rlll
-  - 🇺🇸 US 1055 | 参考2.0M | http
-  - AL-Tirana-922503-rbib
   - FR-Gravelines-9817415-rplp
   - 🇲🇽 MX 07 | 4.1M | http
   - VN-Kiến Hưng-h-318411319-rlly
+  - AL-Tirana-922503-rbib
 - name: 前置自动
   type: url-test
   url: http://cp.cloudflare.com/generate_204
