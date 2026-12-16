@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1797345250,
-  "updatedAtISO": "2026-12-15T14:34:10Z",
+  "updatedAt": 1797379858,
+  "updatedAtISO": "2026-12-16T00:10:58Z",
   "frontCount": 8,
   "stats": {
-    "raw": 281,
+    "raw": 274,
     "kept": 24,
     "byType": {
       "vless": 24
