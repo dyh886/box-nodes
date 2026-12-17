@@ -6,12 +6,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: TH-Bangkok-h-8323618-rlll
-  type: socks5
-  server: 87.83.236.186
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
 - name: FR-Gravelines-9817415-rplp
   type: http
   server: 87.98.174.157
@@ -26,3 +20,9 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
+- name: TH-Bangkok-h-8323618-rlll
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
