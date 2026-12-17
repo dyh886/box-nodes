@@ -4,28 +4,6 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: FR-Gravelines-9817415-rplp
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: VN-Kiến Hưng-h-318411319-rlly
-  type: socks5
-  server: 103.184.113.190
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
 - name: 🇺🇸 US 1060 | 参考4.7M | http
   server: 23.133.176.14
   port: 443
@@ -39,31 +17,21 @@ proxies:
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: C01-FR
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: FR-Gravelines-9817415-rplp
-- name: C02-AL
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: AL-Tirana-922503-rbib
-- name: C03-VN
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
-- name: C04-US
+- name: FR-Gravelines-9817415-rplp
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: VN-Kiến Hưng-h-318411319-rlly
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: C01-US
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -71,7 +39,7 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
-- name: C05-TH
+- name: C02-TH
   type: ss
   server: 107.172.186.223
   port: 19443
@@ -79,6 +47,22 @@ proxies:
   password: dcf866cff7b6d032c727c2756f0a45c9
   udp: true
   dialer-proxy: TH-Bangkok-h-8323618-rlll
+- name: C03-FR
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: FR-Gravelines-9817415-rplp
+- name: C04-VN
+  type: ss
+  server: 107.172.186.223
+  port: 19443
+  cipher: chacha20-ietf-poly1305
+  password: dcf866cff7b6d032c727c2756f0a45c9
+  udp: true
+  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -95,11 +79,10 @@ proxy-groups:
   tolerance: 150
   lazy: false
   proxies:
-  - C01-FR
-  - C02-AL
-  - C03-VN
-  - C04-US
-  - C05-TH
+  - C01-US
+  - C02-TH
+  - C03-FR
+  - C04-VN
 - name: 代理
   type: select
   default: 链自动
@@ -111,11 +94,10 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - FR-Gravelines-9817415-rplp
-  - AL-Tirana-922503-rbib
-  - VN-Kiến Hưng-h-318411319-rlly
   - 🇺🇸 US 1060 | 参考4.7M | http
   - TH-Bangkok-h-8323618-rlll
+  - FR-Gravelines-9817415-rplp
+  - VN-Kiến Hưng-h-318411319-rlly
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
