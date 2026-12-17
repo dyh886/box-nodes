@@ -4,6 +4,105 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: US-Phoenix-91539318-ojjg
+  type: http
+  server: 129.153.93.183
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 129.153.93.183
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-ovvo
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Fort Lauderdale-13517220-oeoo
+  type: http
+  server: 66.135.172.202
+  port: 443
+  tls: true
+  sni: 66.135.172.202
+  skip-cert-verify: true
+- name: DE-Nuremberg-310916311-oknv
+  type: http
+  server: 213.109.163.119
+  port: 443
+  tls: true
+  sni: 213.109.163.119
+  skip-cert-verify: true
+- name: TH-Bangkok-h-8323618-rlll
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: US-Sanford-432623-ojng
+  type: http
+  server: 71.43.26.234
+  port: 443
+  tls: true
+  sni: 71.43.26.234
+  skip-cert-verify: true
+- name: FR-La Jarrie-6425515-oovv
+  type: http
+  server: 82.64.255.151
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: TW-Taipei-h-23110418-ovkg
+  type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+- name: 🇨🇦 CA 100 | http
+  port: 443
+  server: 4.172.245.121
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: DE-Berlin-79213223-ouvn
+  type: http
+  server: 217.92.132.233
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: PL-Warsaw-11155413-oxnu
+  type: http
+  server: 151.115.54.133
+  port: 443
+  tls: true
+  sni: 151.115.54.133
+  skip-cert-verify: true
+- name: 🇲🇽 MX 07 | 4.1M | http
+  port: 443
+  server: 45.134.9.41
+  skip-cert-verify: true
+  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: FR-Gravelines-1941625-okjg
+  type: http
+  server: 141.94.16.250
+  port: 443
+  tls: true
+  sni: 141.94.16.250
+  skip-cert-verify: true
+- name: NL-Alkmaar-7311-ovvu
+  type: http
+  server: 5.2.73.112
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: 🇺🇸 US 1060 | 参考4.7M | http
   server: 23.133.176.14
   port: 443
@@ -25,12 +124,28 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
-- name: TH-Bangkok-h-8323618-rlll
-  type: socks5
-  server: 87.83.236.186
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: JP-Tokyo-1372379-owwu
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: RU-Novosibirsk-147714-uuow
+  type: http
+  server: 82.147.71.46
+  port: 443
+  tls: true
+  sni: 82.147.71.46
+  skip-cert-verify: true
+- name: 🇱🇻 LV 16 | http
+  type: http
+  server: 185.219.159.15
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 185.219.159.15
+  skip-cert-verify: true
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -50,10 +165,26 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
+  - US-Phoenix-91539318-ojjg
+  - US-Los Angeles-28193-ovvo
+  - US-Fort Lauderdale-13517220-oeoo
+  - DE-Nuremberg-310916311-oknv
+  - TH-Bangkok-h-8323618-rlll
+  - US-Sanford-432623-ojng
+  - FR-La Jarrie-6425515-oovv
+  - TW-Taipei-h-23110418-ovkg
+  - 🇨🇦 CA 100 | http
+  - DE-Berlin-79213223-ouvn
+  - PL-Warsaw-11155413-oxnu
+  - 🇲🇽 MX 07 | 4.1M | http
+  - FR-Gravelines-1941625-okjg
+  - NL-Alkmaar-7311-ovvu
   - 🇺🇸 US 1060 | 参考4.7M | http
   - FR-Gravelines-9817415-rplp
   - VN-Kiến Hưng-h-318411319-rlly
-  - TH-Bangkok-h-8323618-rlll
+  - JP-Tokyo-1372379-owwu
+  - RU-Novosibirsk-147714-uuow
+  - 🇱🇻 LV 16 | http
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
