@@ -1,12 +1,14 @@
 {
-  "updatedAt": 1797473049,
-  "updatedAtISO": "2026-12-17T02:04:09Z",
+  "updatedAt": 1797474795,
+  "updatedAtISO": "2026-12-17T02:33:15Z",
   "frontCount": 4,
   "stats": {
-    "raw": 274,
+    "raw": 283,
     "kept": 24,
     "byType": {
-      "vless": 24
+      "vless": 22,
+      "trojan": 1,
+      "vmess": 1
     },
     "stablePassed": 4,
     "poolKept": 4
