@@ -1,70 +1,4 @@
 proxies:
-- name: US-Los Angeles-28193-ovvo
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-fklf
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-qyae
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-fnss
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: US-Sanford-432623-ojng
-  type: http
-  server: 71.43.26.234
-  port: 443
-  tls: true
-  sni: 71.43.26.234
-  skip-cert-verify: true
-- name: DE-Nuremberg-9699412-qzdd
-  type: http
-  server: 159.69.94.125
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-fjnl
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: US-Phoenix-91539318-ojjg
-  type: http
-  server: 129.153.93.183
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 129.153.93.183
-  skip-cert-verify: true
-- name: VN-Hanoi-2257112-fkzv
-  type: http
-  server: 14.225.71.128
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: ES-Alcàsser-8776918-fqjk
   type: http
   server: 188.77.69.184
@@ -77,12 +11,27 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 US 1060 | 参考4.7M | http
-  server: 23.133.176.14
-  port: 443
+- name: JP-Tokyo-1372379-nxff
   type: http
-  password: None
+  server: fan.587475.xyz
+  port: 443
   tls: true
+  sni: fan.587475.xyz
+- name: US-Los Angeles-28193-ovvo
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-nfuk
+  type: http
+  server: 38.28.193.188
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 38.28.193.188
   skip-cert-verify: true
 - name: TH-Bangkok-h-8323618-rlll
   type: socks5
@@ -90,38 +39,9 @@ proxies:
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: CA-Beauharnois-24421012-qzyp
+- name: US-Los Angeles-28193-fklf
   type: http
-  server: 142.44.210.129
-  port: 443
-  tls: true
-  sni: 142.44.210.129
-  skip-cert-verify: true
-- name: FR-Saint-Denis-6623522-fjvh
-  type: http
-  server: 82.66.235.221
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: RU-Novosibirsk-147714-ppme
-  type: http
-  server: 82.147.71.46
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP-Tokyo-1372379-pqpz
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: fan.571589.xyz
-- name: DE-Berlin-79213223-ouvn
-  type: http
-  server: 217.92.132.233
+  server: fan.226278.xyz
   port: 443
   tls: true
   skip-cert-verify: true
@@ -134,9 +54,60 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DE-Frankfurt am Main-54410716-qpze
+- name: US-Los Angeles-28193-fnss
   type: http
-  server: 185.44.107.166
+  server: 38.28.193.71
   port: 443
   tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: VN-Hanoi-2257112-fkzv
+  type: http
+  server: 14.225.71.128
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: DE-Berlin-79213223-ouvn
+  type: http
+  server: 217.92.132.233
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Sanford-432623-ojng
+  type: http
+  server: 71.43.26.234
+  port: 443
+  tls: true
+  sni: 71.43.26.234
+  skip-cert-verify: true
+- name: US-Phoenix-91539318-ojjg
+  type: http
+  server: 129.153.93.183
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 129.153.93.183
+  skip-cert-verify: true
+- name: PL-Warsaw-11155413-nbmr
+  type: http
+  server: 151.115.54.133
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 151.115.54.133
+  skip-cert-verify: true
+- name: LV-Riga-52191591-nmik
+  type: http
+  server: 185.219.159.15
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-qyae
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
   skip-cert-verify: true
