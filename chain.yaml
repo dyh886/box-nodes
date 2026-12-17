@@ -11,12 +11,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: TH-Bangkok-h-8323618-rlll
-  type: socks5
-  server: 87.83.236.186
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
 - name: FR-Gravelines-9817415-rplp
   type: http
   server: 87.98.174.157
@@ -31,38 +25,12 @@ proxies:
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
-- name: C01-US
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: 🇺🇸 US 1060 | 参考4.7M | http
-- name: C02-TH
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: TH-Bangkok-h-8323618-rlll
-- name: C03-FR
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: FR-Gravelines-9817415-rplp
-- name: C04-VN
-  type: ss
-  server: 107.172.186.223
-  port: 19443
-  cipher: chacha20-ietf-poly1305
-  password: dcf866cff7b6d032c727c2756f0a45c9
-  udp: true
-  dialer-proxy: VN-Kiến Hưng-h-318411319-rlly
+- name: TH-Bangkok-h-8323618-rlll
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -72,22 +40,10 @@ proxies:
   udp: true
   dialer-proxy: 前置总控
 proxy-groups:
-- name: 链自动
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 600
-  tolerance: 150
-  lazy: false
-  proxies:
-  - C01-US
-  - C02-TH
-  - C03-FR
-  - C04-VN
 - name: 代理
   type: select
-  default: 链自动
+  default: DediRock-LA
   proxies:
-  - 链自动
   - DediRock-LA
   - 前置总控
   - DIRECT
@@ -95,9 +51,9 @@ proxy-groups:
   type: select
   proxies: &id001
   - 🇺🇸 US 1060 | 参考4.7M | http
-  - TH-Bangkok-h-8323618-rlll
   - FR-Gravelines-9817415-rplp
   - VN-Kiến Hưng-h-318411319-rlly
+  - TH-Bangkok-h-8323618-rlll
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
