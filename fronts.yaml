@@ -1,26 +1,4 @@
 proxies:
-- name: FR-Gravelines-9817415-rplp
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: AL-Tirana-922503-rbib
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: VN-Kiến Hưng-h-318411319-rlly
-  type: socks5
-  server: 103.184.113.190
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
 - name: 🇺🇸 US 1060 | 参考4.7M | http
   server: 23.133.176.14
   port: 443
@@ -34,3 +12,17 @@ proxies:
   port: 62000
   username: ks8783236c597
   password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: FR-Gravelines-9817415-rplp
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: VN-Kiến Hưng-h-318411319-rlly
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
