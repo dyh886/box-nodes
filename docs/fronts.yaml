@@ -1,12 +1,24 @@
 proxies:
-- name: US-Los Angeles-28193-nfuk
+- name: US-Dallas-1331761-kooc
   type: http
-  server: 38.28.193.188
+  server: 23.133.176.14
   port: 443
   username: 'null'
   password: 'null'
   tls: true
-  sni: 38.28.193.188
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-fnss
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-fklf
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
   skip-cert-verify: true
 - name: US-Los Angeles-28193-qyae
   type: http
@@ -22,47 +34,14 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Phoenix-91539318-ojjg
+- name: US-Los Angeles-28193-nfuk
   type: http
-  server: 129.153.93.183
+  server: 38.28.193.188
   port: 443
   username: 'null'
   password: 'null'
   tls: true
-  sni: 129.153.93.183
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-fklf
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: TW-Taipei-h-23110324-figg
-  type: http
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: tw4-cdn-route.couldflare-cdn.com
-- name: US-Los Angeles-28193-fnss
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: HK-Tsing Yi-285532-figv
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  tls: true
-- name: US-Sanford-432623-ojng
-  type: http
-  server: 71.43.26.234
-  port: 443
-  tls: true
-  sni: 71.43.26.234
+  sni: 38.28.193.188
   skip-cert-verify: true
 - name: 🇲🇽 MX 07 | 4.1M | http
   port: 443
@@ -73,17 +52,67 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: VN-Hanoi-2257112-fkzv
+- name: US-Fort Lauderdale-13517220-fvkg
   type: http
-  server: 14.225.71.128
+  server: 66.135.172.202
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Sanford-432623-ojng
+  type: http
+  server: 71.43.26.234
+  port: 443
+  tls: true
+  sni: 71.43.26.234
+  skip-cert-verify: true
+- name: CA-Beauharnois-24421012-kihi
+  type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: JP-Chiyoda City-h-31221952-kssk
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
 - name: HK-Tsing Yi-285532-fpgg
   type: http
   server: 151.242.183.28
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: FR-Paris-193817-kaos
+  type: http
+  server: 20.19.38.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: HK-Tsing Yi-285532-ksii
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  sni: 202.85.53.25
+  skip-cert-verify: true
+- name: NL-Dronten-551188-kbcc
+  type: http
+  server: 5.255.118.82
+  port: 443
+  tls: true
+  sni: 5.255.118.82
+  skip-cert-verify: true
+- name: AL-Tirana-922503-kbvb
+  type: http
+  server: 91.92.250.33
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 91.92.250.33
   skip-cert-verify: true
 - name: ES-Alcàsser-8776918-fqjk
   type: http
@@ -91,11 +120,12 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Fort Lauderdale-13517220-fvkg
+- name: SG-Singapore-33510711-knii
   type: http
-  server: 66.135.172.202
+  server: 213.35.107.110
   port: 443
   tls: true
+  sni: 213.35.107.110
   skip-cert-verify: true
 - name: NL-Haarlem-15244-fkez
   type: http
@@ -104,35 +134,11 @@ proxies:
   tls: true
   sni: 51.15.24.45
   skip-cert-verify: true
-- name: FR-Saint-Denis-6623522-fpev
+- name: NL-Haarlem-1582439-kbac
   type: http
-  server: 82.66.235.221
+  server: 51.158.243.91
   port: 443
   username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: TH-Bangkok-h-8323618-rlll
-  type: socks5
-  server: 87.83.236.186
-  port: 62000
-  username: ks8783236c597
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-- name: LV-Riga-52191591-nmik
-  type: http
-  server: 185.219.159.15
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP-Tokyo-1372379-nxff
-  type: http
-  server: fan.587475.xyz
-  port: 443
-  tls: true
-  sni: fan.587475.xyz
-- name: DE-Berlin-79213223-ouvn
-  type: http
-  server: 217.92.132.233
-  port: 443
+  password: None
   tls: true
   skip-cert-verify: true
