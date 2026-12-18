@@ -4,6 +4,14 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: 🇺🇸 US 1090 | 参考3.0M | http
+  type: http
+  server: 162.243.146.243
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: a2f392f3.acsnet.co
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
@@ -25,12 +33,12 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-qyae
+- name: US-Los Angeles-28193-kohv
   type: http
-  server: 38.28.193.39
+  server: 38.28.193.122
   port: 443
   tls: true
-  sni: 38.28.193.39
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
@@ -70,11 +78,21 @@ proxies:
   tls: true
   sni: 71.43.26.234
   skip-cert-verify: true
-- name: CA-Beauharnois-24421012-kihi
+- name: 🇺🇸 US 1122 | 参考3.0M | http
   type: http
-  server: 142.44.210.129
+  server: 216.107.139.82
+  port: 443
+  username: ''
+  password: ''
+  tls: true
+  sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-qyae
+  type: http
+  server: 38.28.193.39
   port: 443
   tls: true
+  sni: 38.28.193.39
   skip-cert-verify: true
 - name: JP-Chiyoda City-h-31221952-kssk
   type: http
@@ -84,11 +102,18 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
-- name: HK-Tsing Yi-285532-fpgg
+- name: CA-Montreal-h-911025-kahc
   type: http
-  server: 151.242.183.28
+  server: 3.99.110.253
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: HK-Tsing Yi-285532-khhh
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  tls: true
+  sni: fan.240104.xyz
   skip-cert-verify: true
 - name: FR-Paris-193817-kaos
   type: http
@@ -103,34 +128,11 @@ proxies:
   tls: true
   sni: 202.85.53.25
   skip-cert-verify: true
-- name: NL-Dronten-551188-kbcc
+- name: CA-Beauharnois-24421012-kihi
   type: http
-  server: 5.255.118.82
+  server: 142.44.210.129
   port: 443
   tls: true
-  sni: 5.255.118.82
-  skip-cert-verify: true
-- name: AL-Tirana-922503-kbvb
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 91.92.250.33
-  skip-cert-verify: true
-- name: ES-Alcàsser-8776918-fqjk
-  type: http
-  server: 188.77.69.184
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: SG-Singapore-33510711-knii
-  type: http
-  server: 213.35.107.110
-  port: 443
-  tls: true
-  sni: 213.35.107.110
   skip-cert-verify: true
 - name: NL-Haarlem-15244-fkez
   type: http
@@ -139,12 +141,10 @@ proxies:
   tls: true
   sni: 51.15.24.45
   skip-cert-verify: true
-- name: NL-Haarlem-1582439-kbac
+- name: GB-London-3251087-ksob
   type: http
-  server: 51.158.243.91
+  server: 203.25.108.72
   port: 443
-  username: 'null'
-  password: None
   tls: true
   skip-cert-verify: true
 - name: DediRock-LA
@@ -166,26 +166,26 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
+  - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Los Angeles-28193-fnss
   - US-Los Angeles-28193-fklf
-  - US-Los Angeles-28193-qyae
+  - US-Los Angeles-28193-kohv
   - US-Los Angeles-28193-ovvo
   - US-Los Angeles-28193-nfuk
   - 🇲🇽 MX 07 | 4.1M | http
   - US-Fort Lauderdale-13517220-fvkg
   - US-Sanford-432623-ojng
-  - CA-Beauharnois-24421012-kihi
+  - 🇺🇸 US 1122 | 参考3.0M | http
+  - US-Los Angeles-28193-qyae
   - JP-Chiyoda City-h-31221952-kssk
-  - HK-Tsing Yi-285532-fpgg
+  - CA-Montreal-h-911025-kahc
+  - HK-Tsing Yi-285532-khhh
   - FR-Paris-193817-kaos
   - HK-Tsing Yi-285532-ksii
-  - NL-Dronten-551188-kbcc
-  - AL-Tirana-922503-kbvb
-  - ES-Alcàsser-8776918-fqjk
-  - SG-Singapore-33510711-knii
+  - CA-Beauharnois-24421012-kihi
   - NL-Haarlem-15244-fkez
-  - NL-Haarlem-1582439-kbac
+  - GB-London-3251087-ksob
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
