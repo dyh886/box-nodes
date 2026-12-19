@@ -1,20 +1,20 @@
 {
-  "updatedAt": 1797668091,
-  "updatedAtISO": "2026-12-19T08:14:51Z",
+  "updatedAt": 1797682524,
+  "updatedAtISO": "2026-12-19T12:15:24Z",
   "frontCount": 20,
   "stats": {
-    "raw": 307,
-    "kept": 300,
+    "raw": 299,
+    "kept": 299,
     "byType": {
-      "vless": 38,
-      "trojan": 4,
-      "vmess": 45,
+      "vless": 32,
+      "trojan": 2,
+      "vmess": 21,
       "hysteria2": 2,
-      "anytls": 7,
-      "ss": 41,
+      "anytls": 5,
+      "ss": 20,
       "hysteria": 1,
-      "http": 146,
-      "socks5": 16
+      "http": 178,
+      "socks5": 38
     },
     "stablePassed": 20,
     "poolKept": 20
