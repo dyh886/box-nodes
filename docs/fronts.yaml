@@ -26,12 +26,12 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-iqrd
+- name: US-Los Angeles-28193-vwzj
   type: http
-  server: 38.28.193.122
+  server: fan.226278.xyz
   port: 443
   tls: true
-  sni: 38.28.193.122
+  sni: fan.226278.xyz
   skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
@@ -41,26 +41,19 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vwzj
+- name: US-Los Angeles-28193-qyae
   type: http
-  server: fan.226278.xyz
+  server: 38.28.193.39
   port: 443
   tls: true
-  sni: fan.226278.xyz
+  sni: 38.28.193.39
   skip-cert-verify: true
-- name: US-Los Angeles-28193-fnss
+- name: US-Los Angeles-28193-iqrd
   type: http
-  server: 38.28.193.71
+  server: 38.28.193.122
   port: 443
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-jevt
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  sni: 38.28.193.188
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Centennial-h-985010-hchn
   type: http
@@ -77,18 +70,6 @@ proxies:
   tls: true
   sni: 162.244.227.36
   skip-cert-verify: true
-- name: US-Hilton Head Island-7530-ejvj
-  type: http
-  server: 207.5.30.9
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Fort Lauderdale-13517220-fvkg
-  type: http
-  server: 66.135.172.202
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: 🇲🇽 MX 07 | 4.1M | http
   port: 443
   server: 45.134.9.41
@@ -98,13 +79,12 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸 US 1107 | 参考2.8M | http
+- name: US-Fort Lauderdale-13517220-fvkg
   type: http
-  server: 71.43.26.234
+  server: 66.135.172.202
   port: 443
-  skip-cert-verify: true
   tls: true
-  sni: 71.43.26.234
+  skip-cert-verify: true
 - name: 🇺🇸 US 1122 | 参考3.0M | http
   type: http
   server: 216.107.139.82
@@ -114,11 +94,33 @@ proxies:
   tls: true
   sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
   skip-cert-verify: true
+- name: 🇺🇸 US 1107 | 参考2.8M | http
+  type: http
+  server: 71.43.26.234
+  port: 443
+  skip-cert-verify: true
+  tls: true
+  sni: 71.43.26.234
 - name: CA-Beauharnois-24421012-kihi
   type: http
   server: 142.44.210.129
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: JP-Shibuya City-h-31227424-qgdw
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-jevt
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  sni: 38.28.193.188
   skip-cert-verify: true
 - name: JP-Chiyoda City-h-31221952-hbhe
   type: http
@@ -128,18 +130,9 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
-- name: US-Los Angeles-28193-qyae
+- name: HK-Tsing Yi-285532-ivtx
   type: http
-  server: 38.28.193.39
+  server: 202.85.53.25
   port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-qgdw
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
