@@ -1,13 +1,13 @@
 proxies:
-- name: US-Fremont-335520-huje
-  type: http
-  server: 45.33.55.200
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Phoenix-91539318-hhzh
   type: http
   server: 129.153.93.183
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Fremont-335520-huje
+  type: http
+  server: 45.33.55.200
   port: 443
   tls: true
   skip-cert-verify: true
@@ -34,32 +34,12 @@ proxies:
   tls: true
   sni: 38.28.193.39
   skip-cert-verify: true
-- name: US-Los Angeles-28193-jevt
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  sni: 38.28.193.188
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
   server: 38.28.193.1
   port: 443
   tls: true
   sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-zxnl
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-iqrd
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Centennial-h-985010-hchn
   type: http
@@ -72,6 +52,13 @@ proxies:
   server: 20.42.108.114
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-jevt
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  sni: 38.28.193.188
   skip-cert-verify: true
 - name: US-Fort Lauderdale-13517220-fvkg
   type: http
@@ -86,17 +73,35 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 71.43.26.234
+- name: US-Los Angeles-28193-zxnl
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: CA-Beauharnois-24421012-kihi
   type: http
   server: 142.44.210.129
   port: 443
   tls: true
   skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-qgdw
+- name: JP-Chiyoda City-h-31221952-onor
   type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
+  server: jpgmo101-cdn-route.couldflare-cdn.com
   port: 443
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+- name: US-Los Angeles-28193-iqrd
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
+- name: FR-Paris-151855-oshc
+  type: http
+  server: 51.15.185.53
+  port: 443
   tls: true
   skip-cert-verify: true
