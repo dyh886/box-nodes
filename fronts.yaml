@@ -1,10 +1,4 @@
 proxies:
-- name: US-Phoenix-91539318-hhzh
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -27,12 +21,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-qyae
+- name: US-Los Angeles-28193-iqrd
   type: http
-  server: 38.28.193.39
+  server: 38.28.193.122
   port: 443
   tls: true
-  sni: 38.28.193.39
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
@@ -41,16 +35,23 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-iqrd
+- name: US-Los Angeles-28193-jevt
   type: http
-  server: 38.28.193.122
+  server: 38.28.193.188
   port: 443
   tls: true
-  sni: 38.28.193.122
+  sni: 38.28.193.188
   skip-cert-verify: true
-- name: US-Los Angeles-28193-zxnl
+- name: US-Los Angeles-28193-qyae
   type: http
-  server: 38.28.193.71
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-rola
+  type: http
+  server: fan.226278.xyz
   port: 443
   tls: true
   skip-cert-verify: true
@@ -60,15 +61,15 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Boydton-4210811-aatl
-  type: http
-  server: 20.42.108.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Fort Lauderdale-13517220-fvkg
   type: http
   server: 66.135.172.202
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: CA-Montreal-h-911025-geod
+  type: http
+  server: 3.99.110.253
   port: 443
   tls: true
   skip-cert-verify: true
@@ -79,19 +80,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 71.43.26.234
-- name: CA-Montreal-h-911025-geod
-  type: http
-  server: 3.99.110.253
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-jevt
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  sni: 38.28.193.188
-  skip-cert-verify: true
 - name: JP-Chiyoda City-h-31221952-onor
   type: http
   server: jpgmo101-cdn-route.couldflare-cdn.com
@@ -99,10 +87,9 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-- name: FR-Gravelines-9817415-glyw
+- name: FR-Paris-193817-rxaz
   type: http
-  server: 87.98.174.157
-  port: 6103
+  server: 20.19.38.176
+  port: 443
   tls: true
-  sni: 87.98.174.157
   skip-cert-verify: true
