@@ -27,12 +27,25 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-zxnl
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-qyae
   type: http
   server: 38.28.193.39
   port: 443
   tls: true
   sni: 38.28.193.39
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-jevt
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  sni: 38.28.193.188
   skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
@@ -47,18 +60,18 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-iqrd
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
 - name: US-Boydton-4210811-aatl
   type: http
   server: 20.42.108.114
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-jevt
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  sni: 38.28.193.188
   skip-cert-verify: true
 - name: US-Fort Lauderdale-13517220-fvkg
   type: http
@@ -73,9 +86,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: 71.43.26.234
-- name: US-Los Angeles-28193-zxnl
+- name: CA-Montreal-h-911025-geod
   type: http
-  server: 38.28.193.71
+  server: 3.99.110.253
   port: 443
   tls: true
   skip-cert-verify: true
@@ -92,12 +105,12 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-- name: US-Los Angeles-28193-iqrd
+- name: FR-Gravelines-9817415-glyw
   type: http
-  server: 38.28.193.122
-  port: 443
+  server: 87.98.174.157
+  port: 6103
   tls: true
-  sni: 38.28.193.122
+  sni: 87.98.174.157
   skip-cert-verify: true
 - name: FR-Paris-151855-oshc
   type: http
