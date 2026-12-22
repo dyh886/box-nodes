@@ -32,6 +32,13 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-czel
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-jevt
   type: http
   server: 38.28.193.188
@@ -39,32 +46,18 @@ proxies:
   tls: true
   sni: 38.28.193.188
   skip-cert-verify: true
-- name: US-Los Angeles-28193-ovvo
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-imhn
   type: http
   server: fan.226278.xyz
   port: 443
   tls: true
   sni: fan.226278.xyz
-- name: US-Los Angeles-28193-kifk
+- name: US-Los Angeles-28193-ovvo
   type: http
-  server: 38.28.193.71
+  server: 38.28.193.1
   port: 443
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-qyae
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
+  sni: 38.28.193.1
   skip-cert-verify: true
 - name: US-Centennial-h-985010-hchn
   type: http
@@ -92,6 +85,13 @@ proxies:
   tls: true
   sni: 142.44.210.129
   skip-cert-verify: true
+- name: US-Los Angeles-28193-kifk
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-hizu
   type: http
   server: jpgmo102-cdn-route.couldflare-cdn.com
@@ -109,6 +109,12 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
+- name: FR-Paris-193817-cili
+  type: http
+  server: 20.19.38.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: FR-Paris-151855-pyye
   type: http
   server: 51.15.185.53
@@ -139,17 +145,18 @@ proxy-groups:
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
+  - US-Los Angeles-28193-czel
   - US-Los Angeles-28193-jevt
-  - US-Los Angeles-28193-ovvo
   - US-Los Angeles-28193-imhn
-  - US-Los Angeles-28193-kifk
-  - US-Los Angeles-28193-qyae
+  - US-Los Angeles-28193-ovvo
   - US-Centennial-h-985010-hchn
   - US-Sabetha-22442273-kqak
   - US-Boydton-4210811-rfmk
   - CA-Beauharnois-24421012-rdqs
+  - US-Los Angeles-28193-kifk
   - JP-Shibuya City-h-31227424-hizu
   - JP-Chiyoda City-h-31221952-hizz
+  - FR-Paris-193817-cili
   - FR-Paris-151855-pyye
 - name: 前置自动
   type: url-test
