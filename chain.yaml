@@ -4,6 +4,12 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: US-Phoenix-91539318-krza
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -25,6 +31,13 @@ proxies:
   tls: true
   sni: 38.28.193.188
   skip-cert-verify: true
+- name: US-Los Angeles-28193-qyae
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
   server: 38.28.193.1
@@ -32,12 +45,19 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-qyae
+- name: US-Los Angeles-28193-kifk
   type: http
-  server: 38.28.193.39
+  server: 38.28.193.71
   port: 443
   tls: true
-  sni: 38.28.193.39
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-iqrd
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
@@ -53,6 +73,12 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Sabetha-22442273-kqak
+  type: http
+  server: 162.244.227.36
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Boydton-4210811-rfmk
   type: http
   server: 20.42.108.114
@@ -60,27 +86,12 @@ proxies:
   tls: true
   sni: 20.42.108.114
   skip-cert-verify: true
-- name: US-Fort Lauderdale-13517220-hsvu
-  type: http
-  server: 66.135.172.202
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: CA-Beauharnois-24421012-rdqs
   type: http
   server: 142.44.210.129
   port: 443
   tls: true
   sni: 142.44.210.129
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-hizu
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
 - name: JP-Chiyoda City-h-31221952-hizz
   type: http
@@ -90,12 +101,14 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
-- name: US-Los Angeles-28193-iqrd
+- name: JP-Shibuya City-h-31227424-hizu
   type: http
-  server: 38.28.193.122
+  server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  sni: 38.28.193.122
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
 - name: US-Los Angeles-28193-imhn
   type: http
@@ -122,19 +135,21 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
+  - US-Phoenix-91539318-krza
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Los Angeles-28193-jevt
-  - US-Los Angeles-28193-ovvo
   - US-Los Angeles-28193-qyae
+  - US-Los Angeles-28193-ovvo
+  - US-Los Angeles-28193-kifk
+  - US-Los Angeles-28193-iqrd
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-hchn
+  - US-Sabetha-22442273-kqak
   - US-Boydton-4210811-rfmk
-  - US-Fort Lauderdale-13517220-hsvu
   - CA-Beauharnois-24421012-rdqs
-  - JP-Shibuya City-h-31227424-hizu
   - JP-Chiyoda City-h-31221952-hizz
-  - US-Los Angeles-28193-iqrd
+  - JP-Shibuya City-h-31227424-hizu
   - US-Los Angeles-28193-imhn
 - name: 前置自动
   type: url-test
