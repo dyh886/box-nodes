@@ -1,10 +1,4 @@
 proxies:
-- name: US-Phoenix-91539318-krza
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -27,6 +21,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-ktcf
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-czel
   type: http
   server: 38.28.193.122
@@ -41,12 +41,6 @@ proxies:
   tls: true
   sni: 38.28.193.188
   skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
 - name: US-Los Angeles-28193-ovvo
   type: http
   server: 38.28.193.1
@@ -73,12 +67,14 @@ proxies:
   tls: true
   sni: 20.42.108.114
   skip-cert-verify: true
-- name: CA-Beauharnois-24421012-rdqs
+- name: CA-Toronto-7224512-kjnc
   type: http
-  server: 142.44.210.129
+  server: 4.172.245.121
   port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: 142.44.210.129
+  sni: 4.172.245.121
   skip-cert-verify: true
 - name: US-Los Angeles-28193-kifk
   type: http
@@ -86,6 +82,25 @@ proxies:
   port: 443
   tls: true
   sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-imhn
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
+- name: CA-Beauharnois-24421012-rdqs
+  type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  sni: 142.44.210.129
+  skip-cert-verify: true
+- name: US-Phoenix-91539318-krza
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
   skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-hizu
   type: http
@@ -96,24 +111,9 @@ proxies:
   tls: true
   sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
-- name: JP-Chiyoda City-h-31221952-hizz
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
 - name: FR-Paris-193817-cili
   type: http
   server: 20.19.38.176
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: FR-Paris-151855-pyye
-  type: http
-  server: 51.15.185.53
-  port: 443
-  tls: true
-  sni: 51.15.185.53
   skip-cert-verify: true
