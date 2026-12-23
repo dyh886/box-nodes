@@ -19,6 +19,20 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
+- name: US-Dallas-1331761-kooc
+  type: http
+  server: 23.133.176.14
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-imhn
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
 - name: US-Los Angeles-28193-czel
   type: http
   server: 38.28.193.122
@@ -26,12 +40,10 @@ proxies:
   tls: true
   sni: 38.28.193.122
   skip-cert-verify: true
-- name: US-Dallas-1331761-kooc
+- name: US-Los Angeles-28193-ktcf
   type: http
-  server: 23.133.176.14
+  server: 38.28.193.39
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
@@ -41,9 +53,17 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-ktcf
+- name: US-Los Angeles-28193-miwt
   type: http
-  server: 38.28.193.39
+  server: 38.28.193.188
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-mlxs
+  type: http
+  server: 38.28.193.71
   port: 443
   tls: true
   skip-cert-verify: true
@@ -72,6 +92,12 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Hilton Head Island-7530-msqs
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: CA-Toronto-7224512-kjnc
   type: http
   server: 4.172.245.121
@@ -81,12 +107,6 @@ proxies:
   tls: true
   sni: 4.172.245.121
   skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
 - name: 🇯🇵 JP 01 | 参考9.2M | http
   type: http
   server: jpgmo101-cdn-route.couldflare-cdn.com
@@ -102,4 +122,10 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   sni: jpgmo102-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- name: FR-Paris-151855-muim
+  type: http
+  server: 51.15.185.53
+  port: 443
+  tls: true
   skip-cert-verify: true
