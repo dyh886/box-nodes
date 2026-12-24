@@ -1,10 +1,4 @@
 proxies:
-- name: US-Phoenix-91539318-krza
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -27,27 +21,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-czel
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-ovvo
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-oqur
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-miwt
   type: http
   server: 38.28.193.188
@@ -56,13 +29,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
+- name: US-Los Angeles-28193-imhn
   type: http
-  server: 38.28.193.71
+  server: fan.226278.xyz
   port: 443
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
+  sni: fan.226278.xyz
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -70,12 +42,47 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
+- name: US-Los Angeles-28193-ovvo
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-czel
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-oqur
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
 - name: US-Boydton-4210811-rfmk
   type: http
   server: 20.42.108.114
   port: 443
   tls: true
   sni: 20.42.108.114
+  skip-cert-verify: true
+- name: US-Hilton Head Island-7530-prrt
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  sni: 207.5.30.9
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
   skip-cert-verify: true
 - name: CA-Toronto-7224512-kjnc
   type: http
@@ -101,9 +108,3 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
