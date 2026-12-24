@@ -4,12 +4,6 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: US-Phoenix-91539318-krza
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -32,27 +26,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-czel
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-ovvo
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-oqur
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-miwt
   type: http
   server: 38.28.193.188
@@ -61,13 +34,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
+- name: US-Los Angeles-28193-imhn
   type: http
-  server: 38.28.193.71
+  server: fan.226278.xyz
   port: 443
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
+  sni: fan.226278.xyz
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -75,12 +47,47 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
+- name: US-Los Angeles-28193-ovvo
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-czel
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-oqur
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
 - name: US-Boydton-4210811-rfmk
   type: http
   server: 20.42.108.114
   port: 443
   tls: true
   sni: 20.42.108.114
+  skip-cert-verify: true
+- name: US-Hilton Head Island-7530-prrt
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  sni: 207.5.30.9
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
   skip-cert-verify: true
 - name: CA-Toronto-7224512-kjnc
   type: http
@@ -106,12 +113,6 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -131,21 +132,21 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - US-Phoenix-91539318-krza
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
-  - US-Los Angeles-28193-czel
-  - US-Los Angeles-28193-ovvo
-  - US-Los Angeles-28193-oqur
   - US-Los Angeles-28193-miwt
-  - US-Los Angeles-28193-opou
+  - US-Los Angeles-28193-imhn
   - US-Centennial-h-985010-lasy
+  - US-Los Angeles-28193-ovvo
+  - US-Los Angeles-28193-czel
+  - US-Los Angeles-28193-oqur
   - US-Boydton-4210811-rfmk
+  - US-Hilton Head Island-7530-prrt
+  - US-Los Angeles-28193-opou
   - CA-Toronto-7224512-kjnc
   - CA-Beauharnois-24421012-qrxa
   - JP-Shibuya City-h-31227424-lvas
-  - US-Los Angeles-28193-imhn
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
