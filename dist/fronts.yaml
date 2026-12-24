@@ -19,13 +19,6 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
-- name: US-Los Angeles-28193-czel
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
@@ -34,12 +27,26 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-czel
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
   server: 38.28.193.1
   port: 443
   tls: true
   sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-oqur
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
   skip-cert-verify: true
 - name: US-Los Angeles-28193-miwt
   type: http
@@ -49,19 +56,13 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-oqur
+- name: US-Los Angeles-28193-opou
   type: http
-  server: 38.28.193.39
+  server: 38.28.193.71
   port: 443
   tls: true
-  sni: 38.28.193.39
+  sni: 38.28.193.71
   skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -75,13 +76,6 @@ proxies:
   port: 443
   tls: true
   sni: 20.42.108.114
-  skip-cert-verify: true
-- name: US-Fort Lauderdale-13517220-ouhq
-  type: http
-  server: 66.135.172.202
-  port: 443
-  tls: true
-  sni: 66.135.172.202
   skip-cert-verify: true
 - name: CA-Toronto-7224512-kjnc
   type: http
@@ -107,17 +101,9 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
+- name: US-Los Angeles-28193-imhn
   type: http
-  server: 38.28.193.71
+  server: fan.226278.xyz
   port: 443
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: FR-Paris-3172902-okkr
-  type: http
-  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
-  port: 443
-  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-  tls: true
+  sni: fan.226278.xyz
