@@ -26,6 +26,13 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
@@ -41,18 +48,24 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vqoq
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-vvcv
   type: http
   server: 38.28.193.188
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-vqoq
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-imhn
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -66,11 +79,12 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Charlottesville-9020616-uwau
+- name: US-Fort Lauderdale-13517220-fhhw
   type: http
-  server: 47.90.206.169
-  port: 7615
+  server: 66.135.172.202
+  port: 443
   tls: true
+  sni: 66.135.172.202
   skip-cert-verify: true
 - name: CA-Toronto-7224512-kjnc
   type: http
@@ -81,10 +95,12 @@ proxies:
   tls: true
   sni: 4.172.245.121
   skip-cert-verify: true
-- name: CA-Montreal-h-911025-plac
+- name: US-Columbia-3424910-fyfb
   type: http
-  server: 3.99.110.253
-  port: 443
+  server: 173.42.49.102
+  port: 8090
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: CA-Beauharnois-24421012-qrxa
@@ -94,24 +110,23 @@ proxies:
   tls: true
   sni: 142.44.210.129
   skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
+- name: US-Alexandria-4188139-fhmf
   type: http
-  server: fan.226278.xyz
-  port: 443
+  server: 184.188.139.2
+  port: 8090
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: fan.226278.xyz
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
+  sni: 184.188.139.2
   skip-cert-verify: true
-- name: DE-Frankfurt am Main-0171323-uaax
+- name: JP-Chiyoda City-h-31221952-fmqb
   type: http
-  server: 130.17.13.234
-  port: 8443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
 - name: TW-Changhua-h-12462418-uawn
   type: http
@@ -121,13 +136,12 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   sni: twmoon1-cdn-route.couldflare-cdn.com
-- name: FR-Paris-3172902-plqq
+- name: FR-Paris-151855-fllq
   type: http
-  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
+  server: 51.15.185.53
   port: 443
-  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
   tls: true
+  skip-cert-verify: true
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -150,21 +164,22 @@ proxy-groups:
   - US-Phoenix-91539318-uwhh
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
+  - US-Los Angeles-28193-opou
   - US-Dallas-1331761-kooc
   - US-Los Angeles-28193-ovvo
-  - US-Los Angeles-28193-vqoq
   - US-Los Angeles-28193-vvcv
+  - US-Los Angeles-28193-vqoq
+  - US-Los Angeles-28193-imhn
   - US-Centennial-h-985010-lasy
   - US-Boydton-4210811-vvob
-  - US-Charlottesville-9020616-uwau
+  - US-Fort Lauderdale-13517220-fhhw
   - CA-Toronto-7224512-kjnc
-  - CA-Montreal-h-911025-plac
+  - US-Columbia-3424910-fyfb
   - CA-Beauharnois-24421012-qrxa
-  - US-Los Angeles-28193-imhn
-  - US-Los Angeles-28193-opou
-  - DE-Frankfurt am Main-0171323-uaax
+  - US-Alexandria-4188139-fhmf
+  - JP-Chiyoda City-h-31221952-fmqb
   - TW-Changhua-h-12462418-uawn
-  - FR-Paris-3172902-plqq
+  - FR-Paris-151855-fllq
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
