@@ -5,14 +5,6 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Phoenix-91539318-uwhh
-  type: http
-  server: 129.153.93.183
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
   server: 162.243.146.243
@@ -29,6 +21,32 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-xvxw
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
+- name: US-Centennial-h-985010-lasy
+  type: http
+  server: 64.98.50.100
+  port: 443
+  tls: true
+  sni: 64.98.50.100
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Boydton-4210811-vvob
+  type: http
+  server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
   server: 38.28.193.1
@@ -42,20 +60,13 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
+- name: 🇯🇵 JP 01 | 参考9.2M | http
   type: http
-  server: 38.28.193.71
+  server: jpgmo101-cdn-route.couldflare-cdn.com
   port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: US-Centennial-h-985010-lasy
-  type: http
-  server: 64.98.50.100
-  port: 443
-  tls: true
-  sni: 64.98.50.100
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-xvhw
   type: http
   server: 38.28.193.122
@@ -63,38 +74,15 @@ proxies:
   tls: true
   sni: 38.28.193.122
   skip-cert-verify: true
-- name: US-Boydton-4210811-vvob
+- name: DE-Frankfurt am Main-0171323-jqyq
   type: http
-  server: 20.42.108.114
-  port: 443
+  server: 130.17.13.234
+  port: 8443
   tls: true
   skip-cert-verify: true
-- name: US-Fort Lauderdale-13517220-fhhw
+- name: FR-Paris-151855-jlsq
   type: http
-  server: 66.135.172.202
+  server: 51.15.185.53
   port: 443
   tls: true
-  sni: 66.135.172.202
-  skip-cert-verify: true
-- name: CA-Toronto-7224512-kjnc
-  type: http
-  server: 4.172.245.121
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 4.172.245.121
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvxw
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
-- name: CA-Beauharnois-24421012-qrxa
-  type: http
-  server: 142.44.210.129
-  port: 443
-  tls: true
-  sni: 142.44.210.129
   skip-cert-verify: true
