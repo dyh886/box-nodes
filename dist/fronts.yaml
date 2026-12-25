@@ -1,4 +1,11 @@
 proxies:
+- name: US-Phoenix-91539318-cyac
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  sni: 129.153.93.183
+  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -21,19 +28,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-xvxw
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
-- name: US-Centennial-h-985010-lasy
-  type: http
-  server: 64.98.50.100
-  port: 443
-  tls: true
-  sni: 64.98.50.100
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-opou
   type: http
   server: 38.28.193.71
@@ -41,11 +35,31 @@ proxies:
   tls: true
   sni: 38.28.193.71
   skip-cert-verify: true
-- name: US-Boydton-4210811-vvob
+- name: US-Los Angeles-28193-vvcv
   type: http
-  server: 20.42.108.114
+  server: 38.28.193.188
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-xvxw
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
+- name: US-Centennial-h-985010-lasy
+  type: http
+  server: 64.98.50.100
+  port: 443
+  tls: true
+  sni: 64.98.50.100
   skip-cert-verify: true
 - name: US-Los Angeles-28193-ovvo
   type: http
@@ -54,25 +68,11 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vvcv
+- name: US-Boydton-4210811-vvob
   type: http
-  server: 38.28.193.188
+  server: 20.42.108.114
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: 🇯🇵 JP 01 | 参考9.2M | http
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
   skip-cert-verify: true
 - name: DE-Frankfurt am Main-0171323-jqyq
   type: http
