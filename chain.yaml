@@ -25,12 +25,25 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
+- name: US-Los Angeles-28193-ovvo
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
   port: 443
   username: 'null'
   password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-vvcv
+  type: http
+  server: 38.28.193.188
+  port: 443
   tls: true
   skip-cert-verify: true
 - name: US-Los Angeles-28193-opou
@@ -40,25 +53,6 @@ proxies:
   tls: true
   sni: 38.28.193.71
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vvcv
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvxw
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -66,29 +60,23 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
-- name: US-Los Angeles-28193-ovvo
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
 - name: US-Boydton-4210811-vvob
   type: http
   server: 20.42.108.114
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
 - name: DE-Frankfurt am Main-0171323-jqyq
   type: http
   server: 130.17.13.234
   port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: FR-Paris-151855-jlsq
-  type: http
-  server: 51.15.185.53
-  port: 443
   tls: true
   skip-cert-verify: true
 - name: DediRock-LA
@@ -113,16 +101,14 @@ proxy-groups:
   - US-Phoenix-91539318-cyac
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
-  - US-Dallas-1331761-kooc
-  - US-Los Angeles-28193-opou
-  - US-Los Angeles-28193-vvcv
-  - US-Los Angeles-28193-xvxw
-  - US-Los Angeles-28193-xvhw
-  - US-Centennial-h-985010-lasy
   - US-Los Angeles-28193-ovvo
+  - US-Dallas-1331761-kooc
+  - US-Los Angeles-28193-vvcv
+  - US-Los Angeles-28193-opou
+  - US-Centennial-h-985010-lasy
   - US-Boydton-4210811-vvob
+  - US-Los Angeles-28193-xvhw
   - DE-Frankfurt am Main-0171323-jqyq
-  - FR-Paris-151855-jlsq
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
