@@ -21,12 +21,24 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
+- name: US-Los Angeles-28193-vvcv
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-opou
   type: http
   server: 38.28.193.71
   port: 443
   tls: true
   sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-vqoq
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
   skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
@@ -43,24 +55,6 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vvcv
-  type: http
-  server: 38.28.193.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-vqoq
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-imhn
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -74,13 +68,6 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Fort Lauderdale-13517220-fhhw
-  type: http
-  server: 66.135.172.202
-  port: 443
-  tls: true
-  sni: 66.135.172.202
-  skip-cert-verify: true
 - name: CA-Toronto-7224512-kjnc
   type: http
   server: 4.172.245.121
@@ -90,20 +77,12 @@ proxies:
   tls: true
   sni: 4.172.245.121
   skip-cert-verify: true
-- name: US-Columbia-3424910-fyfb
+- name: US-Fort Lauderdale-13517220-fhhw
   type: http
-  server: 173.42.49.102
-  port: 8090
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: CA-Beauharnois-24421012-qrxa
-  type: http
-  server: 142.44.210.129
+  server: 66.135.172.202
   port: 443
   tls: true
-  sni: 142.44.210.129
+  sni: 66.135.172.202
   skip-cert-verify: true
 - name: US-Alexandria-4188139-fhmf
   type: http
@@ -114,6 +93,13 @@ proxies:
   tls: true
   sni: 184.188.139.2
   skip-cert-verify: true
+- name: CA-Beauharnois-24421012-qrxa
+  type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  sni: 142.44.210.129
+  skip-cert-verify: true
 - name: JP-Chiyoda City-h-31221952-fmqb
   type: http
   server: jpgmo101-cdn-route.couldflare-cdn.com
@@ -123,17 +109,15 @@ proxies:
   tls: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
-- name: TW-Changhua-h-12462418-uawn
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: twmoon1-cdn-route.couldflare-cdn.com
 - name: FR-Paris-151855-fllq
   type: http
   server: 51.15.185.53
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: HK-Tsing Yi-285532-piqm
+  type: http
+  server: 202.85.53.25
   port: 443
   tls: true
   skip-cert-verify: true
