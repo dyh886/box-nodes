@@ -32,27 +32,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-bshb
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-iwln
   type: http
   server: 38.28.193.1
@@ -60,11 +39,30 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
+- name: US-Los Angeles-28193-bshb
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-oyeo
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
 - name: US-Los Angeles-28193-vvcv
   type: http
   server: 38.28.193.188
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -87,18 +85,17 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
 - name: DE-Frankfurt am Main-0171323-jqyq
   type: http
   server: 130.17.13.234
   port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: DE-Nuremberg-9699412-burb
-  type: http
-  server: 159.69.94.125
-  port: 443
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: DediRock-LA
@@ -124,16 +121,16 @@ proxy-groups:
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
-  - US-Los Angeles-28193-bshb
-  - US-Los Angeles-28193-xvhw
-  - US-Los Angeles-28193-opou
   - US-Los Angeles-28193-iwln
+  - US-Los Angeles-28193-bshb
+  - US-Los Angeles-28193-oyeo
   - US-Los Angeles-28193-vvcv
+  - US-Los Angeles-28193-xvhw
   - US-Centennial-h-985010-lasy
   - US-Boydton-4210811-vvob
   - CA-Toronto-7224512-iwis
+  - US-Los Angeles-28193-opou
   - DE-Frankfurt am Main-0171323-jqyq
-  - DE-Nuremberg-9699412-burb
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
