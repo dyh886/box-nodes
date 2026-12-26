@@ -27,27 +27,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-bshb
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-iwln
   type: http
   server: 38.28.193.1
@@ -55,11 +34,30 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
+- name: US-Los Angeles-28193-bshb
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-oyeo
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
 - name: US-Los Angeles-28193-vvcv
   type: http
   server: 38.28.193.188
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -82,17 +80,16 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
 - name: DE-Frankfurt am Main-0171323-jqyq
   type: http
   server: 130.17.13.234
   port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: DE-Nuremberg-9699412-burb
-  type: http
-  server: 159.69.94.125
-  port: 443
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
