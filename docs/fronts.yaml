@@ -20,12 +20,12 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
-- name: US-Los Angeles-28193-ovvo
+- name: US-Los Angeles-28193-xvhw
   type: http
-  server: 38.28.193.1
+  server: 38.28.193.122
   port: 443
   tls: true
-  sni: 38.28.193.1
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
@@ -35,11 +35,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vvcv
+- name: US-Los Angeles-28193-ovvo
   type: http
-  server: 38.28.193.188
+  server: 38.28.193.1
   port: 443
   tls: true
+  sni: 38.28.193.1
   skip-cert-verify: true
 - name: US-Los Angeles-28193-opou
   type: http
@@ -47,6 +48,12 @@ proxies:
   port: 443
   tls: true
   sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-vvcv
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -61,12 +68,12 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
+- name: CA-Montreal-h-911025-okpn
   type: http
-  server: 38.28.193.122
+  server: 3.99.110.253
   port: 443
   tls: true
-  sni: 38.28.193.122
+  sni: 3.99.110.253
   skip-cert-verify: true
 - name: DE-Frankfurt am Main-0171323-jqyq
   type: http
