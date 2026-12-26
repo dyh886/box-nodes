@@ -21,13 +21,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-bshb
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-xvhw
   type: http
   server: 38.28.193.122
@@ -35,12 +28,6 @@ proxies:
   tls: true
   sni: 38.28.193.122
   skip-cert-verify: true
-- name: US-Los Angeles-28193-bsyy
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
@@ -48,16 +35,35 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
-- name: US-Los Angeles-28193-ovvo
+- name: US-Los Angeles-28193-opou
   type: http
-  server: 38.28.193.1
+  server: 38.28.193.71
   port: 443
   tls: true
-  sni: 38.28.193.1
+  sni: 38.28.193.71
   skip-cert-verify: true
 - name: US-Boydton-4210811-vvob
   type: http
   server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-bshb
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-bsyy
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
+- name: US-Phoenix-91539318-bbzj
+  type: http
+  server: 129.153.93.183
   port: 443
   tls: true
   skip-cert-verify: true
@@ -66,13 +72,6 @@ proxies:
   server: 38.28.193.188
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
   skip-cert-verify: true
 - name: CA-Beauharnois-24421012-kvxo
   type: http
@@ -84,5 +83,13 @@ proxies:
   type: http
   server: 130.17.13.234
   port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: DE-Nuremberg-9699412-burb
+  type: http
+  server: 159.69.94.125
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
