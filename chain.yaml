@@ -4,6 +4,12 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: US-Phoenix-91539318-bbzj
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Fremont-335520-huje
   type: http
   server: 45.33.55.200
@@ -26,19 +32,19 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-bshb
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-xvhw
   type: http
   server: 38.28.193.122
   port: 443
   tls: true
   sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US-Centennial-h-985010-lasy
-  type: http
-  server: 64.98.50.100
-  port: 443
-  tls: true
-  sni: 64.98.50.100
   skip-cert-verify: true
 - name: US-Los Angeles-28193-opou
   type: http
@@ -47,30 +53,12 @@ proxies:
   tls: true
   sni: 38.28.193.71
   skip-cert-verify: true
-- name: US-Boydton-4210811-vvob
+- name: US-Los Angeles-28193-iwln
   type: http
-  server: 20.42.108.114
+  server: 38.28.193.1
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-bshb
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-bsyy
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  sni: fan.226278.xyz
-- name: US-Phoenix-91539318-bbzj
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
+  sni: 38.28.193.1
   skip-cert-verify: true
 - name: US-Los Angeles-28193-vvcv
   type: http
@@ -78,10 +66,25 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: CA-Beauharnois-24421012-kvxo
+- name: US-Centennial-h-985010-lasy
   type: http
-  server: 142.44.210.129
+  server: 64.98.50.100
   port: 443
+  tls: true
+  sni: 64.98.50.100
+  skip-cert-verify: true
+- name: US-Boydton-4210811-vvob
+  type: http
+  server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: CA-Toronto-7224512-iwis
+  type: http
+  server: 4.172.245.121
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: DE-Frankfurt am Main-0171323-jqyq
@@ -117,18 +120,18 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
+  - US-Phoenix-91539318-bbzj
   - US-Fremont-335520-huje
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
-  - US-Los Angeles-28193-xvhw
-  - US-Centennial-h-985010-lasy
-  - US-Los Angeles-28193-opou
-  - US-Boydton-4210811-vvob
   - US-Los Angeles-28193-bshb
-  - US-Los Angeles-28193-bsyy
-  - US-Phoenix-91539318-bbzj
+  - US-Los Angeles-28193-xvhw
+  - US-Los Angeles-28193-opou
+  - US-Los Angeles-28193-iwln
   - US-Los Angeles-28193-vvcv
-  - CA-Beauharnois-24421012-kvxo
+  - US-Centennial-h-985010-lasy
+  - US-Boydton-4210811-vvob
+  - CA-Toronto-7224512-iwis
   - DE-Frankfurt am Main-0171323-jqyq
   - DE-Nuremberg-9699412-burb
 - name: 前置自动
