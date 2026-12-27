@@ -13,12 +13,11 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
-- name: US-Los Angeles-28193-iwln
+- name: US-Los Angeles-28193-vvcv
   type: http
-  server: 38.28.193.1
+  server: 38.28.193.188
   port: 443
   tls: true
-  sni: 38.28.193.1
   skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
@@ -28,12 +27,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
+- name: US-Los Angeles-28193-iwln
   type: http
-  server: 38.28.193.71
+  server: 38.28.193.1
   port: 443
   tls: true
-  sni: 38.28.193.71
+  sni: 38.28.193.1
   skip-cert-verify: true
 - name: US-Los Angeles-28193-bshb
   type: http
@@ -42,12 +41,38 @@ proxies:
   tls: true
   sni: 38.28.193.39
   skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-oyeo
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
   server: 64.98.50.100
   port: 443
   tls: true
   sni: 64.98.50.100
+  skip-cert-verify: true
+- name: US-Sabetha-22442273-tcrb
+  type: http
+  server: 162.244.227.36
+  port: 443
+  tls: true
+  sni: 162.244.227.36
   skip-cert-verify: true
 - name: US-Boydton-4210811-vvob
   type: http
@@ -63,15 +88,10 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-oyeo
+- name: DE-Frankfurt am Main-0171323-jqyq
   type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-- name: US-Los Angeles-28193-vvcv
-  type: http
-  server: 38.28.193.188
-  port: 443
+  server: 130.17.13.234
+  port: 8443
   tls: true
   skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-vvtn
@@ -81,16 +101,3 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-- name: DE-Frankfurt am Main-0171323-jqyq
-  type: http
-  server: 130.17.13.234
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
