@@ -20,11 +20,12 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-vvcv
+- name: US-Los Angeles-28193-opou
   type: http
-  server: 38.28.193.188
+  server: 38.28.193.71
   port: 443
   tls: true
+  sni: 38.28.193.71
   skip-cert-verify: true
 - name: US-Los Angeles-28193-iwln
   type: http
@@ -32,45 +33,6 @@ proxies:
   port: 443
   tls: true
   sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Centennial-h-985010-lasy
-  type: http
-  server: 64.98.50.100
-  port: 443
-  tls: true
-  sni: 64.98.50.100
-  skip-cert-verify: true
-- name: US-Sabetha-22442273-tcrb
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  sni: 162.244.227.36
-  skip-cert-verify: true
-- name: US-Boydton-4210811-iixb
-  type: http
-  server: 20.42.108.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-oyeo
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-- name: CA-Toronto-7224512-iwis
-  type: http
-  server: 4.172.245.121
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: CA-Beauharnois-24421012-rqjr
-  type: http
-  server: 142.44.210.129
-  port: 443
-  tls: true
   skip-cert-verify: true
 - name: US-Los Angeles-28193-xvhw
   type: http
@@ -86,6 +48,44 @@ proxies:
   tls: true
   sni: 38.28.193.39
   skip-cert-verify: true
+- name: US-Los Angeles-28193-oyeo
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+- name: US-Los Angeles-28193-vvcv
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Centennial-h-985010-lasy
+  type: http
+  server: 64.98.50.100
+  port: 443
+  tls: true
+  sni: 64.98.50.100
+  skip-cert-verify: true
+- name: US-Boydton-4210811-iixb
+  type: http
+  server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: CA-Toronto-7224512-iwis
+  type: http
+  server: 4.172.245.121
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: CA-Beauharnois-24421012-rqjr
+  type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-uhrz
   type: http
   server: jpgmo102-cdn-route.couldflare-cdn.com
@@ -94,31 +94,26 @@ proxies:
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
+- name: JP-Chiyoda City-h-31221952-jdqy
   type: http
-  server: 38.28.193.71
+  server: jpgmo101-cdn-route.couldflare-cdn.com
   port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
 - name: DE-Frankfurt am Main-0171323-jqyq
   type: http
   server: 130.17.13.234
   port: 8443
   tls: true
   skip-cert-verify: true
-- name: JP-Tokyo-1372379-iivi
+- name: FR-Paris-151855-jqqv
   type: http
-  server: fan.587475.xyz
+  server: 51.15.185.53
   port: 443
   tls: true
-  sni: fan.587475.xyz
-- name: FR-Gravelines-9817415-rava
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  tls: true
-  sni: 87.98.174.157
+  sni: 51.15.185.53
   skip-cert-verify: true
 - name: DediRock-LA
   type: ss
@@ -141,21 +136,20 @@ proxy-groups:
   proxies: &id001
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
-  - US-Los Angeles-28193-vvcv
+  - US-Los Angeles-28193-opou
   - US-Los Angeles-28193-iwln
-  - US-Centennial-h-985010-lasy
-  - US-Sabetha-22442273-tcrb
-  - US-Boydton-4210811-iixb
-  - US-Los Angeles-28193-oyeo
-  - CA-Toronto-7224512-iwis
-  - CA-Beauharnois-24421012-rqjr
   - US-Los Angeles-28193-xvhw
   - US-Los Angeles-28193-bshb
+  - US-Los Angeles-28193-oyeo
+  - US-Los Angeles-28193-vvcv
+  - US-Centennial-h-985010-lasy
+  - US-Boydton-4210811-iixb
+  - CA-Toronto-7224512-iwis
+  - CA-Beauharnois-24421012-rqjr
   - JP-Shibuya City-h-31227424-uhrz
-  - US-Los Angeles-28193-opou
+  - JP-Chiyoda City-h-31221952-jdqy
   - DE-Frankfurt am Main-0171323-jqyq
-  - JP-Tokyo-1372379-iivi
-  - FR-Gravelines-9817415-rava
+  - FR-Paris-151855-jqqv
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
