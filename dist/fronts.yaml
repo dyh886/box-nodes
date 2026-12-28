@@ -8,6 +8,13 @@ proxies:
   tls: true
   sni: 129.153.93.183
   skip-cert-verify: true
+- name: US-Fremont-335520-jvjg
+  type: http
+  server: 45.33.55.200
+  port: 443
+  tls: true
+  sni: 45.33.55.200
+  skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
   server: 162.243.146.243
@@ -16,19 +23,18 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
-- name: US-Fremont-335520-jvjg
-  type: http
-  server: 45.33.55.200
-  port: 443
-  tls: true
-  sni: 45.33.55.200
-  skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
   port: 443
   username: 'null'
   password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-zvox
+  type: http
+  server: fan.226278.xyz
+  port: 443
   tls: true
   skip-cert-verify: true
 - name: US-Los Angeles-28193-jvza
@@ -39,26 +45,26 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-bshb
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
 - name: US-Los Angeles-28193-iwln
   type: http
   server: 38.28.193.1
   port: 443
   tls: true
   sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-bshb
+  type: http
+  server: 38.28.193.39
+  port: 443
+  tls: true
+  sni: 38.28.193.39
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -74,12 +80,6 @@ proxies:
   tls: true
   sni: 162.244.227.36
   skip-cert-verify: true
-- name: US-Boydton-4210811-iixb
-  type: http
-  server: 20.42.108.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: CA-Toronto-7224512-iwis
   type: http
   server: 4.172.245.121
@@ -94,16 +94,25 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: DE-Frankfurt am Main-0171323-jqyq
+- name: JP-Shibuya City-h-31227424-zzee
   type: http
-  server: 130.17.13.234
-  port: 8443
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
+- name: 🇯🇵 JP 01 | 参考9.2M | http
   type: http
-  server: 38.28.193.122
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
   port: 443
   tls: true
-  sni: 38.28.193.122
+  sni: 38.28.193.71
   skip-cert-verify: true
