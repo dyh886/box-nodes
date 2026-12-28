@@ -36,6 +36,20 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: US-Los Angeles-28193-iwln
+  type: http
+  server: 38.28.193.1
+  port: 443
+  tls: true
+  sni: 38.28.193.1
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-opou
+  type: http
+  server: 38.28.193.71
+  port: 443
+  tls: true
+  sni: 38.28.193.71
+  skip-cert-verify: true
 - name: US-Los Angeles-28193-zvox
   type: http
   server: fan.226278.xyz
@@ -49,27 +63,6 @@ proxies:
   username: 'null'
   password: 'null'
   tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-iwln
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-bshb
-  type: http
-  server: 38.28.193.39
-  port: 443
-  tls: true
-  sni: 38.28.193.39
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -85,26 +78,23 @@ proxies:
   tls: true
   sni: 162.244.227.36
   skip-cert-verify: true
-- name: CA-Toronto-7224512-iwis
+- name: US-Boydton-4210811-cciq
   type: http
-  server: 4.172.245.121
+  server: 20.42.108.114
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-xvhw
+  type: http
+  server: 38.28.193.122
+  port: 443
+  tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: CA-Beauharnois-24421012-rqjr
   type: http
   server: 142.44.210.129
   port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-zzee
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
 - name: 🇯🇵 JP 01 | 参考9.2M | http
@@ -114,12 +104,19 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-- name: US-Los Angeles-28193-opou
+- name: JP-Shibuya City-h-31227424-zzee
   type: http
-  server: 38.28.193.71
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
+- name: JP-Tokyo-1372379-cnmq
+  type: http
+  server: fan.587475.xyz
   port: 443
   tls: true
-  sni: 38.28.193.71
   skip-cert-verify: true
 - name: DediRock-LA
   type: ss
@@ -144,18 +141,18 @@ proxy-groups:
   - US-Fremont-335520-jvjg
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
+  - US-Los Angeles-28193-iwln
+  - US-Los Angeles-28193-opou
   - US-Los Angeles-28193-zvox
   - US-Los Angeles-28193-jvza
-  - US-Los Angeles-28193-iwln
-  - US-Los Angeles-28193-xvhw
-  - US-Los Angeles-28193-bshb
   - US-Centennial-h-985010-lasy
   - US-Sabetha-22442273-xoxr
-  - CA-Toronto-7224512-iwis
+  - US-Boydton-4210811-cciq
+  - US-Los Angeles-28193-xvhw
   - CA-Beauharnois-24421012-rqjr
-  - JP-Shibuya City-h-31227424-zzee
   - 🇯🇵 JP 01 | 参考9.2M | http
-  - US-Los Angeles-28193-opou
+  - JP-Shibuya City-h-31227424-zzee
+  - JP-Tokyo-1372379-cnmq
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
