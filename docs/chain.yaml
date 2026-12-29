@@ -19,13 +19,6 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
@@ -34,12 +27,26 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
+- name: US-Los Angeles-28193-opou
   type: http
-  server: 38.28.193.122
+  server: 38.28.193.71
   port: 443
   tls: true
-  sni: 38.28.193.122
+  sni: 38.28.193.71
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-zvox
+  type: http
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-28193-jvza
+  type: http
+  server: 38.28.193.188
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
   skip-cert-verify: true
 - name: US-Los Angeles-28193-iwln
   type: http
@@ -48,11 +55,12 @@ proxies:
   tls: true
   sni: 38.28.193.1
   skip-cert-verify: true
-- name: US-Los Angeles-28193-zvox
+- name: US-Los Angeles-28193-xvhw
   type: http
-  server: fan.226278.xyz
+  server: 38.28.193.122
   port: 443
   tls: true
+  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -74,26 +82,17 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Hilton Head Island-7530-kwqw
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  sni: 207.5.30.9
+  skip-cert-verify: true
 - name: CA-Beauharnois-24421012-rqjr
   type: http
   server: 142.44.210.129
   port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-jvza
-  type: http
-  server: 38.28.193.188
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-zzee
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
   skip-cert-verify: true
 - name: 🇯🇵 JP 01 | 参考9.2M | http
@@ -103,15 +102,9 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-- name: FR-Gravelines-9817415-llnh
+- name: FR-Paris-151855-kosk
   type: http
-  server: 87.98.174.157
-  port: 6103
-  tls: true
-  skip-cert-verify: true
-- name: JP-Tokyo-1372379-lvfl
-  type: http
-  server: fan.571589.xyz
+  server: 51.15.185.53
   port: 443
   tls: true
   skip-cert-verify: true
@@ -136,20 +129,19 @@ proxy-groups:
   proxies: &id001
   - US-Fremont-335520-jvjg
   - 🇺🇸 US 1090 | 参考3.0M | http
-  - US-Los Angeles-28193-opou
   - US-Dallas-1331761-kooc
-  - US-Los Angeles-28193-xvhw
-  - US-Los Angeles-28193-iwln
+  - US-Los Angeles-28193-opou
   - US-Los Angeles-28193-zvox
+  - US-Los Angeles-28193-jvza
+  - US-Los Angeles-28193-iwln
+  - US-Los Angeles-28193-xvhw
   - US-Centennial-h-985010-lasy
   - US-Sabetha-22442273-xoxr
   - US-Boydton-4210811-cciq
+  - US-Hilton Head Island-7530-kwqw
   - CA-Beauharnois-24421012-rqjr
-  - US-Los Angeles-28193-jvza
-  - JP-Shibuya City-h-31227424-zzee
   - 🇯🇵 JP 01 | 参考9.2M | http
-  - FR-Gravelines-9817415-llnh
-  - JP-Tokyo-1372379-lvfl
+  - FR-Paris-151855-kosk
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
