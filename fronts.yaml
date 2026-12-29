@@ -1,4 +1,10 @@
 proxies:
+- name: US-Phoenix-91539318-xdhh
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Fremont-335520-jvjg
   type: http
   server: 45.33.55.200
@@ -21,41 +27,6 @@ proxies:
   username: 'null'
   password: 'null'
   tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-opou
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  sni: 38.28.193.71
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-zvox
-  type: http
-  server: fan.226278.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-jvza
-  type: http
-  server: 38.28.193.188
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-iwln
-  type: http
-  server: 38.28.193.1
-  port: 443
-  tls: true
-  sni: 38.28.193.1
-  skip-cert-verify: true
-- name: US-Los Angeles-28193-xvhw
-  type: http
-  server: 38.28.193.122
-  port: 443
-  tls: true
-  sni: 38.28.193.122
   skip-cert-verify: true
 - name: US-Centennial-h-985010-lasy
   type: http
@@ -90,13 +61,28 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇯🇵 JP 01 | 参考9.2M | http
+- name: JP-Shibuya City-h-31227424-xbyf
   type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
+  server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
+  skip-cert-verify: true
+- name: JP-Tokyo-1372379-xbye
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+- name: JP-Tokyo-1372379-xexh
+  type: http
+  server: 14.137.237.91
+  port: 443
+  tls: true
+  sni: 14.137.237.91
+  skip-cert-verify: true
 - name: FR-Paris-151855-kosk
   type: http
   server: 51.15.185.53
