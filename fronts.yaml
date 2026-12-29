@@ -1,10 +1,4 @@
 proxies:
-- name: US-Phoenix-91539318-xdhh
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Fremont-335520-jvjg
   type: http
   server: 45.33.55.200
@@ -35,57 +29,49 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
-- name: US-Sabetha-22442273-xoxr
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  sni: 162.244.227.36
-  skip-cert-verify: true
 - name: US-Boydton-4210811-cciq
   type: http
   server: 20.42.108.114
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Hilton Head Island-7530-kwqw
+- name: US-Charlottesville-9020616-usuq
   type: http
-  server: 207.5.30.9
-  port: 443
+  server: 47.90.206.169
+  port: 7615
   tls: true
-  sni: 207.5.30.9
+  skip-cert-verify: true
+- name: US-Chicago-h-9124716-usyq
+  type: http
+  server: 70.91.247.164
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: US-Columbia-3424910-ulnq
+  type: http
+  server: 173.42.49.102
+  port: 8090
+  tls: true
+  skip-cert-verify: true
+- name: US-Columbia-14222917-ulfq
+  type: http
+  server: 24.142.229.178
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-Alexandria-4188139-ulfn
+  type: http
+  server: 184.188.139.2
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
   skip-cert-verify: true
 - name: CA-Beauharnois-24421012-rqjr
   type: http
   server: 142.44.210.129
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-xbyf
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  skip-cert-verify: true
-- name: JP-Tokyo-1372379-xbye
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- name: JP-Tokyo-1372379-xexh
-  type: http
-  server: 14.137.237.91
-  port: 443
-  tls: true
-  sni: 14.137.237.91
-  skip-cert-verify: true
-- name: FR-Paris-151855-kosk
-  type: http
-  server: 51.15.185.53
   port: 443
   tls: true
   skip-cert-verify: true
