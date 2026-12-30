@@ -1,18 +1,4 @@
 proxies:
-- name: US-Phoenix-91539318-bpiz
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  sni: 129.153.93.183
-  skip-cert-verify: true
-- name: US-Fremont-335520-jvjg
-  type: http
-  server: 45.33.55.200
-  port: 443
-  tls: true
-  sni: 45.33.55.200
-  skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
   server: 162.243.146.243
@@ -77,20 +63,13 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: JP-Osaka-176518-liza
+- name: US-Fremont-335520-jvjg
   type: http
-  server: 64.176.51.83
-  port: 8443
-  tls: true
-  sni: 64.176.51.83
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-xxwx
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
+  server: 45.33.55.200
   port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
+  sni: 45.33.55.200
+  skip-cert-verify: true
 - name: FR-Gravelines-9817415-sjgi
   type: http
   server: 87.98.174.157
@@ -99,3 +78,10 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 🇯🇵 JP 01 | 参考9.2M | http
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
