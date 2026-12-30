@@ -27,15 +27,6 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
-- name: US-Sabetha-22442273-lzuz
-  type: http
-  server: 162.244.227.36
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 162.244.227.36
-  skip-cert-verify: true
 - name: US-Boydton-4210811-cciq
   type: http
   server: 20.42.108.114
@@ -68,28 +59,15 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Fremont-335520-jvjg
+- name: JP-Shibuya City-h-31227424-wkel
   type: http
-  server: 45.33.55.200
-  port: 443
-  tls: true
-  sni: 45.33.55.200
-  skip-cert-verify: true
-- name: FR-Gravelines-9817415-sjgi
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: 🇯🇵 JP 01 | 参考9.2M | http
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
+  server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -112,15 +90,12 @@ proxy-groups:
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
-  - US-Sabetha-22442273-lzuz
   - US-Boydton-4210811-cciq
   - US-Charlottesville-9020616-usuq
   - US-Chicago-h-9124716-usyq
   - CA-Toronto-7224512-lklp
   - CA-Beauharnois-24421012-rqjr
-  - US-Fremont-335520-jvjg
-  - FR-Gravelines-9817415-sjgi
-  - 🇯🇵 JP 01 | 参考9.2M | http
+  - JP-Shibuya City-h-31227424-wkel
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
