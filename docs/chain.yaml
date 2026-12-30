@@ -4,19 +4,19 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: US-Phoenix-91539318-bpiz
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  sni: 129.153.93.183
-  skip-cert-verify: true
 - name: US-Fremont-335520-jvjg
   type: http
   server: 45.33.55.200
   port: 443
   tls: true
   sni: 45.33.55.200
+  skip-cert-verify: true
+- name: US-Phoenix-91539318-bpiz
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  sni: 129.153.93.183
   skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
@@ -40,15 +40,6 @@ proxies:
   port: 443
   tls: true
   sni: 64.98.50.100
-  skip-cert-verify: true
-- name: US-Sabetha-22442273-bisz
-  type: http
-  server: 162.244.227.36
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 162.244.227.36
   skip-cert-verify: true
 - name: US-Charlottesville-9020616-usuq
   type: http
@@ -81,6 +72,14 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
+- name: FR-Gravelines-9817415-sjgi
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -100,17 +99,17 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - US-Phoenix-91539318-bpiz
   - US-Fremont-335520-jvjg
+  - US-Phoenix-91539318-bpiz
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
-  - US-Sabetha-22442273-bisz
   - US-Charlottesville-9020616-usuq
   - US-Boydton-4210811-cciq
   - US-Chicago-h-9124716-usyq
   - CA-Beauharnois-24421012-rqjr
   - JP-Shibuya City-h-31227424-xxwx
+  - FR-Gravelines-9817415-sjgi
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
