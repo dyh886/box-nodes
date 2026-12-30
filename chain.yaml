@@ -4,6 +4,12 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: US-Fremont-335520-yqit
+  type: http
+  server: 45.33.55.200
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
   server: 162.243.146.243
@@ -59,6 +65,15 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: JP-Chiyoda City-h-31221952-ytaf
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-wkel
   type: http
   server: jpgmo102-cdn-route.couldflare-cdn.com
@@ -87,6 +102,7 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
+  - US-Fremont-335520-yqit
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
@@ -95,6 +111,7 @@ proxy-groups:
   - US-Chicago-h-9124716-usyq
   - CA-Toronto-7224512-lklp
   - CA-Beauharnois-24421012-rqjr
+  - JP-Chiyoda City-h-31221952-ytaf
   - JP-Shibuya City-h-31227424-wkel
 - name: 前置自动
   type: url-test
