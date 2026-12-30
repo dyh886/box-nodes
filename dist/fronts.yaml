@@ -1,17 +1,17 @@
 proxies:
-- name: US-Phoenix-91539318-bpiz
-  type: http
-  server: 129.153.93.183
-  port: 443
-  tls: true
-  sni: 129.153.93.183
-  skip-cert-verify: true
 - name: US-Fremont-335520-jvjg
   type: http
   server: 45.33.55.200
   port: 443
   tls: true
   sni: 45.33.55.200
+  skip-cert-verify: true
+- name: US-Phoenix-91539318-bpiz
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  sni: 129.153.93.183
   skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
@@ -35,15 +35,6 @@ proxies:
   port: 443
   tls: true
   sni: 64.98.50.100
-  skip-cert-verify: true
-- name: US-Sabetha-22442273-bisz
-  type: http
-  server: 162.244.227.36
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 162.244.227.36
   skip-cert-verify: true
 - name: US-Charlottesville-9020616-usuq
   type: http
@@ -76,3 +67,11 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
+- name: FR-Gravelines-9817415-sjgi
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
