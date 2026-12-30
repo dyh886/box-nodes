@@ -1,4 +1,10 @@
 proxies:
+- name: US-Fremont-335520-yqit
+  type: http
+  server: 45.33.55.200
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
   server: 162.243.146.243
@@ -53,6 +59,15 @@ proxies:
   server: 142.44.210.129
   port: 443
   tls: true
+  skip-cert-verify: true
+- name: JP-Chiyoda City-h-31221952-ytaf
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-wkel
   type: http
