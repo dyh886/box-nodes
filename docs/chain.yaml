@@ -4,12 +4,10 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: US-Phoenix-91539318-lrlf
+- name: US-Fremont-335520-yqit
   type: http
-  server: 129.153.93.183
+  server: 45.33.55.200
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
@@ -20,12 +18,6 @@ proxies:
   password: e4b72b531a2d10900519
   tls: true
   sni: a2f392f3.acsnet.co
-- name: US-Fremont-335520-yqit
-  type: http
-  server: 45.33.55.200
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Dallas-1331761-kooc
   type: http
   server: 23.133.176.14
@@ -47,12 +39,6 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Charlottesville-9020616-usuq
-  type: http
-  server: 47.90.206.169
-  port: 7615
-  tls: true
-  skip-cert-verify: true
 - name: US-Boydton-4210811-cciq
   type: http
   server: 20.42.108.114
@@ -65,47 +51,21 @@ proxies:
   port: 8443
   tls: true
   skip-cert-verify: true
-- name: CA-Toronto-7224512-lklp
-  type: http
-  server: 4.172.245.121
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: CA-Beauharnois-24421012-rqjr
   type: http
   server: 142.44.210.129
   port: 443
   tls: true
   skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-wkel
+- name: US-Charlottesville-9020616-usuq
   type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
+  server: 47.90.206.169
+  port: 7615
   tls: true
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
 - name: CA-Montreal-h-911025-lrmv
   type: http
   server: 3.99.110.253
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP-Chiyoda City-h-31221952-ytaf
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: HK-Tsing Yi-285532-livm
-  type: http
-  server: 202.85.53.25
   port: 443
   tls: true
   skip-cert-verify: true
@@ -128,21 +88,16 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - US-Phoenix-91539318-lrlf
-  - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Fremont-335520-yqit
+  - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
   - US-Sabetha-22442273-lnuu
-  - US-Charlottesville-9020616-usuq
   - US-Boydton-4210811-cciq
   - US-Chicago-h-9124716-usyq
-  - CA-Toronto-7224512-lklp
   - CA-Beauharnois-24421012-rqjr
-  - JP-Shibuya City-h-31227424-wkel
+  - US-Charlottesville-9020616-usuq
   - CA-Montreal-h-911025-lrmv
-  - JP-Chiyoda City-h-31221952-ytaf
-  - HK-Tsing Yi-285532-livm
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
