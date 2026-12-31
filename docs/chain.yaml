@@ -45,6 +45,13 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Hilton Head Island-7530-hfez
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  sni: 207.5.30.9
+  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
@@ -63,12 +70,14 @@ proxies:
   port: 7615
   tls: true
   skip-cert-verify: true
-- name: CA-Montreal-h-911025-lrmv
+- name: JP-Shibuya City-h-31227424-hppc
   type: http
-  server: 3.99.110.253
+  server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  skip-cert-verify: true
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -94,10 +103,11 @@ proxy-groups:
   - US-Centennial-h-985010-lasy
   - US-Sabetha-22442273-lnuu
   - US-Boydton-4210811-cciq
+  - US-Hilton Head Island-7530-hfez
   - US-Chicago-h-9124716-usyq
   - CA-Beauharnois-24421012-rqjr
   - US-Charlottesville-9020616-usuq
-  - CA-Montreal-h-911025-lrmv
+  - JP-Shibuya City-h-31227424-hppc
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
