@@ -40,6 +40,13 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Hilton Head Island-7530-hfez
+  type: http
+  server: 207.5.30.9
+  port: 443
+  tls: true
+  sni: 207.5.30.9
+  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
@@ -58,9 +65,11 @@ proxies:
   port: 7615
   tls: true
   skip-cert-verify: true
-- name: CA-Montreal-h-911025-lrmv
+- name: JP-Shibuya City-h-31227424-hppc
   type: http
-  server: 3.99.110.253
+  server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  skip-cert-verify: true
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
