@@ -61,6 +61,13 @@ proxies:
   tls: true
   sni: 142.44.210.129
   skip-cert-verify: true
+- name: CA-Montreal-h-911025-mdyu
+  type: http
+  server: 3.99.110.253
+  port: 443
+  tls: true
+  sni: 3.99.110.253
+  skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-qbrm
   type: http
   server: jpgmo102-cdn-route.couldflare-cdn.com
@@ -70,3 +77,11 @@ proxies:
   tls: true
   sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
+- name: JP-Chiyoda City-h-31221952-mvdy
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
