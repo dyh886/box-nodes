@@ -4,11 +4,14 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: US-Fremont-335520-yqit
+- name: US-Phoenix-91539318-bcbj
   type: http
-  server: 45.33.55.200
+  server: 129.153.93.183
   port: 443
+  username: 'null'
+  password: 'null'
   tls: true
+  sni: 129.153.93.183
   skip-cert-verify: true
 - name: 🇺🇸 US 1090 | 参考3.0M | http
   type: http
@@ -39,17 +42,18 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: US-Boydton-4210811-yyjv
-  type: http
-  server: 20.42.108.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
   port: 8443
   tls: true
+  skip-cert-verify: true
+- name: CA-Montreal-h-911025-byfj
+  type: http
+  server: 3.99.110.253
+  port: 443
+  tls: true
+  sni: 3.99.110.253
   skip-cert-verify: true
 - name: JP-Shibuya City-h-31227424-yguf
   type: http
@@ -57,6 +61,12 @@ proxies:
   port: 443
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
+- name: FR-Paris-151855-bdfq
+  type: http
+  server: 51.15.185.53
+  port: 443
   tls: true
   skip-cert-verify: true
 - name: DediRock-LA
@@ -78,14 +88,15 @@ proxy-groups:
 - name: 前置
   type: select
   proxies: &id001
-  - US-Fremont-335520-yqit
+  - US-Phoenix-91539318-bcbj
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
   - US-Sabetha-22442273-avpn
-  - US-Boydton-4210811-yyjv
   - US-Chicago-h-9124716-usyq
+  - CA-Montreal-h-911025-byfj
   - JP-Shibuya City-h-31227424-yguf
+  - FR-Paris-151855-bdfq
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
