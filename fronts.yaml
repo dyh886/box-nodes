@@ -56,10 +56,19 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: JP-Tokyo-1372379-aipv
+- name: JP-Chiyoda City-h-31221952-yglq
   type: http
-  server: fan.571589.xyz
+  server: jpgmo101-cdn-route.couldflare-cdn.com
   port: 443
-  username: bnVsbDpudWxs
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  sni: fan.571589.xyz
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+- name: JP-Shibuya City-h-31227424-yguf
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
