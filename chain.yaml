@@ -61,13 +61,22 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: JP-Tokyo-1372379-aipv
+- name: JP-Chiyoda City-h-31221952-yglq
   type: http
-  server: fan.571589.xyz
+  server: jpgmo101-cdn-route.couldflare-cdn.com
   port: 443
-  username: bnVsbDpudWxs
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  sni: fan.571589.xyz
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+- name: JP-Shibuya City-h-31227424-yguf
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -95,7 +104,8 @@ proxy-groups:
   - US-Sabetha-22442273-avpn
   - US-Chicago-h-9124716-usyq
   - CA-Toronto-7224512-hxxn
-  - JP-Tokyo-1372379-aipv
+  - JP-Chiyoda City-h-31221952-yglq
+  - JP-Shibuya City-h-31227424-yguf
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
