@@ -31,10 +31,27 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
+- name: US-Sabetha-22442273-qrgg
+  type: http
+  server: 162.244.227.36
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 162.244.227.36
+  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
   port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: CA-Toronto-7224512-qyng
+  type: http
+  server: 4.172.245.121
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: CA-Beauharnois-24421012-hgpb
@@ -44,16 +61,12 @@ proxies:
   tls: true
   sni: 142.44.210.129
   skip-cert-verify: true
-- name: CA-Montreal-h-911025-byfj
+- name: JP-Shibuya City-h-31227424-qbrm
   type: http
-  server: 3.99.110.253
+  server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  sni: 3.99.110.253
-  skip-cert-verify: true
-- name: US-Fremont-335520-hbpu
-  type: http
-  server: 45.33.55.200
-  port: 443
-  tls: true
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
