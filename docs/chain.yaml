@@ -36,17 +36,18 @@ proxies:
   tls: true
   sni: 64.98.50.100
   skip-cert-verify: true
-- name: US-Sabetha-22442273-avpn
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
   port: 8443
   tls: true
+  skip-cert-verify: true
+- name: CA-Beauharnois-24421012-hgpb
+  type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  sni: 142.44.210.129
   skip-cert-verify: true
 - name: CA-Montreal-h-911025-byfj
   type: http
@@ -55,17 +56,9 @@ proxies:
   tls: true
   sni: 3.99.110.253
   skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-yguf
+- name: US-Fremont-335520-hbpu
   type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  skip-cert-verify: true
-- name: FR-Paris-151855-bdfq
-  type: http
-  server: 51.15.185.53
+  server: 45.33.55.200
   port: 443
   tls: true
   skip-cert-verify: true
@@ -92,11 +85,10 @@ proxy-groups:
   - 🇺🇸 US 1090 | 参考3.0M | http
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
-  - US-Sabetha-22442273-avpn
   - US-Chicago-h-9124716-usyq
+  - CA-Beauharnois-24421012-hgpb
   - CA-Montreal-h-911025-byfj
-  - JP-Shibuya City-h-31227424-yguf
-  - FR-Paris-151855-bdfq
+  - US-Fremont-335520-hbpu
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
