@@ -1,12 +1,4 @@
 proxies:
-- name: US-Phoenix-91539318-hbsn
-  type: http
-  server: 129.153.93.183
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: US-Fremont-335520-yqit
   type: http
   server: 45.33.55.200
@@ -42,28 +34,18 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
+- name: US-Boydton-4210811-yyjv
+  type: http
+  server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
   port: 8443
   tls: true
   skip-cert-verify: true
-- name: CA-Toronto-7224512-hxxn
-  type: http
-  server: 4.172.245.121
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: JP-Chiyoda City-h-31221952-yglq
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
 - name: JP-Shibuya City-h-31227424-yguf
   type: http
   server: jpgmo102-cdn-route.couldflare-cdn.com
