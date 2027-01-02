@@ -36,18 +36,16 @@ proxies:
   tls: true
   sni: 162.244.227.36
   skip-cert-verify: true
+- name: US-Boydton-4210811-bbtw
+  type: http
+  server: 20.42.108.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
   port: 8443
-  tls: true
-  skip-cert-verify: true
-- name: CA-Toronto-7224512-qyng
-  type: http
-  server: 4.172.245.121
-  port: 443
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: CA-Beauharnois-24421012-hgpb
@@ -56,6 +54,13 @@ proxies:
   port: 443
   tls: true
   sni: 142.44.210.129
+  skip-cert-verify: true
+- name: CA-Montreal-h-911025-bdkw
+  type: http
+  server: 3.99.110.253
+  port: 443
+  tls: true
+  sni: 3.99.110.253
   skip-cert-verify: true
 - name: JP-Chiyoda City-h-31221952-mvdy
   type: http
@@ -74,19 +79,6 @@ proxies:
   tls: true
   sni: jpgmo102-cdn-route.couldflare-cdn.com
   skip-cert-verify: true
-- name: FR-Paris-151855-vsry
-  type: http
-  server: 51.15.185.53
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: FR-Paris-3172902-vtts
-  type: http
-  server: 7df4c46d-ta1og0-tb5rbt-1kcpe.fr.oshuawei.com
-  port: 443
-  username: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
-  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
-  tls: true
 - name: DediRock-LA
   type: ss
   server: 107.172.186.223
@@ -110,13 +102,12 @@ proxy-groups:
   - US-Dallas-1331761-kooc
   - US-Centennial-h-985010-lasy
   - US-Sabetha-22442273-qrgg
+  - US-Boydton-4210811-bbtw
   - US-Chicago-h-9124716-usyq
-  - CA-Toronto-7224512-qyng
   - CA-Beauharnois-24421012-hgpb
+  - CA-Montreal-h-911025-bdkw
   - JP-Chiyoda City-h-31221952-mvdy
   - JP-Shibuya City-h-31227424-qbrm
-  - FR-Paris-151855-vsry
-  - FR-Paris-3172902-vtts
 - name: 前置自动
   type: url-test
   url: https://www.gstatic.com/generate_204
