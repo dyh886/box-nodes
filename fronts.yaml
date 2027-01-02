@@ -35,10 +35,3 @@ proxies:
   port: 8443
   tls: true
   skip-cert-verify: true
-- name: CA-Beauharnois-24421012-hgpb
-  type: http
-  server: 142.44.210.129
-  port: 443
-  tls: true
-  sni: 142.44.210.129
-  skip-cert-verify: true
