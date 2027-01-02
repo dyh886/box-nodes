@@ -1,22 +1,22 @@
 {
-  "updatedAt": 1798892132,
-  "updatedAtISO": "2027-01-02T12:15:32Z",
-  "frontCount": 9,
+  "updatedAt": 1798906533,
+  "updatedAtISO": "2027-01-02T16:15:33Z",
+  "frontCount": 6,
   "stats": {
-    "raw": 288,
-    "kept": 288,
+    "raw": 287,
+    "kept": 287,
     "byType": {
-      "vless": 36,
-      "trojan": 3,
-      "hysteria2": 5,
-      "vmess": 40,
-      "ss": 34,
-      "anytls": 2,
-      "http": 148,
-      "socks5": 20
+      "vless": 27,
+      "trojan": 1,
+      "hysteria2": 3,
+      "vmess": 39,
+      "ss": 29,
+      "anytls": 1,
+      "http": 160,
+      "socks5": 27
     },
-    "stablePassed": 9,
-    "poolKept": 9
+    "stablePassed": 6,
+    "poolKept": 6
   },
   "note": "Node pool only. Landing credentials are not published.",
   "endpoints": {
