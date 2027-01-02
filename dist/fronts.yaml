@@ -31,12 +31,6 @@ proxies:
   tls: true
   sni: 162.244.227.36
   skip-cert-verify: true
-- name: US-Boydton-4210811-bbtw
-  type: http
-  server: 20.42.108.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: US-Chicago-h-9124716-usyq
   type: http
   server: 70.91.247.164
@@ -50,23 +44,25 @@ proxies:
   tls: true
   sni: 142.44.210.129
   skip-cert-verify: true
-- name: JP-Chiyoda City-h-31221952-mvdy
+- name: FR-Paris-3172902-qlgl
   type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
+  server: 7df4c46d-ta1og0-tb5rbt-1kcpe.fr.oshuawei.com
   port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
+  username: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
+  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
   tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- name: FR-Paris-3172902-qlgz
+  type: http
+  server: 8a7d3033-ta1og0-ta5i1s-1j61y.fr.oshuawei.com
+  port: 443
+  username: f13f964e-f06c-11ec-a858-f23c91cfbbc9
+  password: f13f964e-f06c-11ec-a858-f23c91cfbbc9
+  tls: true
+  skip-cert-verify: true
 - name: FR-Gravelines-9817415-gicn
   type: http
   server: 87.98.174.157
   port: 6103
-  tls: true
-  skip-cert-verify: true
-- name: FR-Paris-151855-gidc
-  type: http
-  server: 51.15.185.53
-  port: 443
   tls: true
   skip-cert-verify: true
